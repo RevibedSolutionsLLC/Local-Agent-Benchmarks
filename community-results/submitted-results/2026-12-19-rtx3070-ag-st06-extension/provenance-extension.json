@@ -1,0 +1,32 @@
+{
+  "original_provenance": "2026-12-19-rtx3070-ag-st06-evidence/provenance.json",
+  "source_records": [
+    "reserve256-20261219-222553",
+    "max-vram-20261219-230735",
+    "context-sweep-20261219-233300"
+  ],
+  "context_runner": "context_sweep.py with runner_base.py",
+  "model_hash": "Inherited from original verified provenance; model not rehashed",
+  "transformations": [
+    "Text normalized to UTF-8",
+    "Local paths removed or replaced",
+    "Call choices omitted from AG-ST06 call records",
+    "Context requests represented by metadata and SHA-256 of user content",
+    "Scripts use configurable installation roots"
+  ],
+  "checks": [
+    "A raw summary agrees",
+    "B raw summary agrees",
+    "C raw summary agrees",
+    "D raw summary agrees",
+    "A native hit counts agree",
+    "B native hit counts agree",
+    "C native hit counts agree",
+    "D native hit counts agree",
+    "E native hit counts agree",
+    "F native hit counts agree",
+    "G native hit counts agree",
+    "H native hit counts agree",
+    "H fixture and tool error agree"
+  ]
+}

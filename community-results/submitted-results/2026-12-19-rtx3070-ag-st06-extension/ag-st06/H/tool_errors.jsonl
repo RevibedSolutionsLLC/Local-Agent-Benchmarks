@@ -1,0 +1,1 @@
+{"task": 96, "turn": 1, "expected": ["lookup_inventory", {"identifier": "PROJECT-147138"}], "actual": ["lookup_inventory", {"identifier": "PROJECT-540679"}]}

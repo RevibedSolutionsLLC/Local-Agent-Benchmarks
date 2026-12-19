@@ -1,0 +1,13 @@
+{
+  "scope": "All extension text files before checksum manifest",
+  "patterns": [
+    "private-key",
+    "token",
+    "credential-assignment",
+    "private-path",
+    "hermes",
+    "local-root"
+  ],
+  "matches": 0,
+  "limitations": "Pattern-based scan; synthetic data and logs reviewed by allowlist. Cannot guarantee absence of all private information."
+}

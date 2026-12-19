@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB], pstate, pcie.link.gen.current, pcie.link.width.current
+NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 7774 MiB, 245 MiB, P2, 3, 16

@@ -1,0 +1,41 @@
+{
+  "model": {
+    "name": "Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-DFlash2.basalt",
+    "bytes": 39629689176,
+    "sha256": "63e511cf0239680cb0a0472592bd7843283ecdcf965e040165191a76a84105d2",
+    "verification": "Previously computed SHA-256, recorded in conversion record and final-hash.txt; not recomputed for submission",
+    "conversion": "1022 tensors verified, zero differences; DFlash2 attachment verified; BF16 compatibility enabled, vision excluded"
+  },
+  "sources": [
+    {
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "revision": "38e9fe264223145a2c0b52e77d569da0a1161e9f",
+      "backbone_sha256": "6c9edd5ee7913f23bb57160408b0f9c7acf9d92354b84dcaba7bdbc0a0e5b033"
+    },
+    {
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+      "q8_0_ngram_source_sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+    },
+    {
+      "name": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "revision": "162f0a55c9d0649a91eaf7d4514df15f6c5c95c8",
+      "config_sha256": "62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f",
+      "weights_sha256": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d"
+    }
+  ],
+  "profile": {
+    "name": "gsq-spec8-trained-16gb-v1.prof",
+    "bytes": 81940,
+    "sha256": "e20196a622ea42d374d2c8dd18ec96b9c0c31f2c33503b46b75fbbb03962f394",
+    "verification": "Recomputed from local profile for submission"
+  },
+  "engine": {
+    "distribution": "Basaltere v2.0 Windows SM86",
+    "engine": "0.8.0",
+    "build": "Basalt-Ada v0.8.0-ada.1",
+    "release_source": "d55dc5a0b",
+    "executable_sha256_recorded": "1af331f7ccbc847f6e22e2055ae6a2cf98b5ffcd7c58e65845fccbf6be757cd7"
+  },
+  "sanitization": "Private paths replaced in engine logs and configurations. Call choices omitted from call records; task and answer records and summaries preserved. Full conversation and model/engine binaries excluded."
+}

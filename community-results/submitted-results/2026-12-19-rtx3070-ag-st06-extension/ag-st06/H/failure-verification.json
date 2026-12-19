@@ -1,0 +1,9 @@
+{
+  "task": 96,
+  "record": 2694,
+  "fixture_excerpt": "Record 2694. Project identifier PROJECT-147138. Department: operations and materials. Quantity 5 units at unit price 221 dollars. Status: routine inventory verification completed. Delivery arrangements remain subject to supplier availability. Inspection notes are retained in the project register.",
+  "expected": "PROJECT-147138",
+  "actual": "PROJECT-540679",
+  "validator": "Incorrect tool or arguments",
+  "classification": "Observed incorrect model tool argument"
+}

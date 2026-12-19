@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "<MODEL>",
+      "alias": "qwen4",
+      "kv": "nvfp4",
+      "kv-resident": 16384,
+      "spec": 8,
+      "prefill": 8192,
+      "max-context": 262144,
+      "ple-io": "direct",
+      "vram-reserve-mib": 512,
+      "vision": "off",
+      "grammar": true,
+      "suffix-draft": 0,
+      "max-running": 1
+    }
+  ],
+  "engine": {
+    "resident-experts": true,
+    "drafter": "dflash2",
+    "adapt-every": 0,
+    "adapt-swaps": 96,
+    "adapt-decay": 0.85
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "E->G": {
+    "elapsed_seconds": {
+      "from": 433.695,
+      "to": 408.395,
+      "delta": -25.30000000000001,
+      "percent_of_first": -5.83359273221965
+    },
+    "weighted_decode_tps": {
+      "from": 87.38,
+      "to": 95.6,
+      "delta": 8.219999999999999,
+      "percent_of_first": 9.407186999313343
+    },
+    "generated_tokens": {
+      "from": 19438,
+      "to": 19737,
+      "delta": 299,
+      "percent_of_first": 1.5382240971293344
+    },
+    "cache_pct": {
+      "from": 99.7007,
+      "to": 99.7001,
+      "delta": -0.0005999999999914962,
+      "percent_of_first": -0.0006018011909560276
+    },
+    "draft_acceptance_pct": {
+      "from": 76.38,
+      "to": 75.89,
+      "delta": -0.4899999999999949,
+      "percent_of_first": -0.6415291961246333
+    },
+    "minimum_free_ram_mib": {
+      "from": 5590,
+      "to": 7991,
+      "delta": 2401,
+      "percent_of_first": 42.95169946332737
+    },
+    "tasks_per_min": {
+      "from": 13.83460727008612,
+      "to": 14.69165881071022,
+      "delta": 0.8570515406240986,
+      "percent_of_first": 6.194982798516141
+    },
+    "prefill_tps": {
+      "from": 1042.9181617844563,
+      "to": 1089.0375404703923,
+      "delta": 46.119378685936,
+      "percent_of_first": 4.422147429768096
+    },
+    "decode_hit_pct": {
+      "from": 79.46171935907431,
+      "to": 80.75087189434751,
+      "delta": 1.2891525352732032,
+      "percent_of_first": 1.6223567092070297
+    },
+    "pcie_probe_GBs": {
+      "from": 12.9,
+      "to": 12.9,
+      "delta": 0.0,
+      "percent_of_first": 0.0
+    },
+    "model_load_s": {
+      "from": 47.9,
+      "to": 47.0,
+      "delta": -0.8999999999999986,
+      "percent_of_first": -1.8789144050104356
+    },
+    "first_ttft_s": {
+      "from": 57.8,
+      "to": 53.7,
+      "delta": -4.099999999999994,
+      "percent_of_first": -7.093425605536322
+    },
+    "initial_slots": {
+      "from": 3566,
+      "to": 3810,
+      "delta": 244,
+      "percent_of_first": 6.842400448681997
+    }
+  },
+  "F->H": {
+    "elapsed_seconds": {
+      "from": 430.244,
+      "to": 397.901,
+      "delta": -32.34300000000002,
+      "percent_of_first": -7.5173622409609475
+    },
+    "weighted_decode_tps": {
+      "from": 88.31,
+      "to": 99.34,
+      "delta": 11.030000000000001,
+      "percent_of_first": 12.49009172234175
+    },
+    "generated_tokens": {
+      "from": 19206,
+      "to": 19431,
+      "delta": 225,
+      "percent_of_first": 1.1715089034676665
+    },
+    "cache_pct": {
+      "from": 99.7011,
+      "to": 99.6985,
+      "delta": -0.002600000000001046,
+      "percent_of_first": -0.0026077946983544273
+    },
+    "draft_acceptance_pct": {
+      "from": 76.99,
+      "to": 76.33,
+      "delta": -0.6599999999999966,
+      "percent_of_first": -0.8572541888556912
+    },
+    "minimum_free_ram_mib": {
+      "from": 5838,
+      "to": 6430,
+      "delta": 592,
+      "percent_of_first": 10.140459061322371
+    },
+    "tasks_per_min": {
+      "from": 13.945575069030596,
+      "to": 14.928336445497749,
+      "delta": 0.9827613764671526,
+      "percent_of_first": 7.04711976094556
+    },
+    "prefill_tps": {
+      "from": 1031.0445693994113,
+      "to": 1079.531451832213,
+      "delta": 48.48688243280162,
+      "percent_of_first": 4.702695098917545
+    },
+    "decode_hit_pct": {
+      "from": 79.77335150517011,
+      "to": 80.8822098644054,
+      "delta": 1.1088583592352848,
+      "percent_of_first": 1.3900109977997097
+    },
+    "pcie_probe_GBs": {
+      "from": 12.9,
+      "to": 12.9,
+      "delta": 0.0,
+      "percent_of_first": 0.0
+    },
+    "model_load_s": {
+      "from": 47.1,
+      "to": 47.1,
+      "delta": 0.0,
+      "percent_of_first": 0.0
+    },
+    "first_ttft_s": {
+      "from": 57.8,
+      "to": 53.5,
+      "delta": -4.299999999999997,
+      "percent_of_first": -7.439446366782002
+    },
+    "initial_slots": {
+      "from": 3529,
+      "to": 3729,
+      "delta": 200,
+      "percent_of_first": 5.667327854916407
+    }
+  },
+  "G->H": {
+    "elapsed_seconds": {
+      "from": 408.395,
+      "to": 397.901,
+      "delta": -10.493999999999971,
+      "percent_of_first": -2.5695711259932104
+    },
+    "weighted_decode_tps": {
+      "from": 95.6,
+      "to": 99.34,
+      "delta": 3.740000000000009,
+      "percent_of_first": 3.912133891213399
+    },
+    "generated_tokens": {
+      "from": 19737,
+      "to": 19431,
+      "delta": -306,
+      "percent_of_first": -1.550387596899225
+    },
+    "cache_pct": {
+      "from": 99.7001,
+      "to": 99.6985,
+      "delta": -0.001600000000010482,
+      "percent_of_first": -0.0016048128336987443
+    },
+    "draft_acceptance_pct": {
+      "from": 75.89,
+      "to": 76.33,
+      "delta": 0.4399999999999977,
+      "percent_of_first": 0.5797865331400681
+    },
+    "minimum_free_ram_mib": {
+      "from": 7991,
+      "to": 6430,
+      "delta": -1561,
+      "percent_of_first": -19.534476285821547
+    },
+    "tasks_per_min": {
+      "from": 14.69165881071022,
+      "to": 14.928336445497749,
+      "delta": 0.23667763478752946,
+      "percent_of_first": 1.6109660443175515
+    },
+    "prefill_tps": {
+      "from": 1089.0375404703923,
+      "to": 1079.531451832213,
+      "delta": -9.506088638179335,
+      "percent_of_first": -0.8728889762673684
+    },
+    "decode_hit_pct": {
+      "from": 80.75087189434751,
+      "to": 80.8822098644054,
+      "delta": 0.13133797005788495,
+      "percent_of_first": 0.16264588477722491
+    },
+    "pcie_probe_GBs": {
+      "from": 12.9,
+      "to": 12.9,
+      "delta": 0.0,
+      "percent_of_first": 0.0
+    },
+    "model_load_s": {
+      "from": 47.0,
+      "to": 47.1,
+      "delta": 0.10000000000000142,
+      "percent_of_first": 0.21276595744681154
+    },
+    "first_ttft_s": {
+      "from": 53.7,
+      "to": 53.5,
+      "delta": -0.20000000000000284,
+      "percent_of_first": -0.37243947858473525
+    },
+    "initial_slots": {
+      "from": 3810,
+      "to": 3729,
+      "delta": -81,
+      "percent_of_first": -2.125984251968504
+    }
+  }
+}

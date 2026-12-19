@@ -1,0 +1,186 @@
+[
+  {
+    "target": 4096,
+    "actual_context": 4098,
+    "generated": 1024,
+    "decode_tps": 99.0060718567506,
+    "prefill_tps": 1895.993337651522,
+    "expert_hit_pct": 83.57981687898089,
+    "draft_acceptance_pct": 69.16488222698072,
+    "initial_slots": 3475,
+    "final_slots": 3475,
+    "finish_reason": "length",
+    "elapsed_s": 13.047000000020489,
+    "available_ram_mib": 9189,
+    "gpu_before": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 869 MiB, 7150 MiB, P0, 3, 16",
+    "gpu_ready": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 7472 MiB, 547 MiB, P2, 3, 16",
+    "capacity_events": [],
+    "hit_counts": [
+      335924,
+      401920
+    ]
+  },
+  {
+    "target": 8192,
+    "actual_context": 8129,
+    "generated": 1024,
+    "decode_tps": 96.83764563474051,
+    "prefill_tps": 2453.6673709628735,
+    "expert_hit_pct": 85.81644786910198,
+    "draft_acceptance_pct": 66.19144602851324,
+    "initial_slots": 3684,
+    "final_slots": 3684,
+    "finish_reason": "length",
+    "elapsed_s": 14.422000000020489,
+    "available_ram_mib": 9396,
+    "gpu_before": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 632 MiB, 7387 MiB, P0, 3, 16",
+    "gpu_ready": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 7670 MiB, 349 MiB, P2, 3, 16",
+    "capacity_events": [],
+    "hit_counts": [
+      360841,
+      420480
+    ]
+  },
+  {
+    "target": 16384,
+    "actual_context": 16243,
+    "generated": 1024,
+    "decode_tps": 90.40984619731242,
+    "prefill_tps": 3021.1665798675695,
+    "expert_hit_pct": 85.74116362192215,
+    "draft_acceptance_pct": 68.69369369369369,
+    "initial_slots": 3721,
+    "final_slots": 3646,
+    "finish_reason": "length",
+    "elapsed_s": 17.29700000002049,
+    "available_ram_mib": 9396,
+    "gpu_before": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 592 MiB, 7427 MiB, P0, 3, 16",
+    "gpu_ready": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 7712 MiB, 307 MiB, P2, 3, 16",
+    "capacity_events": [
+      [
+        3721,
+        3646
+      ]
+    ],
+    "hit_counts": [
+      345434,
+      402880
+    ]
+  },
+  {
+    "target": 32768,
+    "actual_context": 32487,
+    "generated": 1024,
+    "decode_tps": 105.1356290683587,
+    "prefill_tps": 3172.434670520683,
+    "expert_hit_pct": 87.34821428571429,
+    "draft_acceptance_pct": 73.47740667976424,
+    "initial_slots": 3721,
+    "final_slots": 3625,
+    "finish_reason": "length",
+    "elapsed_s": 20.65600000001723,
+    "available_ram_mib": 9445,
+    "gpu_before": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 592 MiB, 7427 MiB, P0, 3, 16",
+    "gpu_ready": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 7712 MiB, 307 MiB, P2, 3, 16",
+    "capacity_events": [
+      [
+        3721,
+        3646
+      ],
+      [
+        3646,
+        3625
+      ]
+    ],
+    "hit_counts": [
+      361971,
+      414400
+    ]
+  },
+  {
+    "target": 65536,
+    "actual_context": 65016,
+    "generated": 1024,
+    "decode_tps": 91.38777331548415,
+    "prefill_tps": 3348.0784184480067,
+    "expert_hit_pct": 84.59538431061807,
+    "draft_acceptance_pct": 69.39655172413794,
+    "initial_slots": 3721,
+    "final_slots": 3583,
+    "finish_reason": "length",
+    "elapsed_s": 31.29699999996228,
+    "available_ram_mib": 9093,
+    "gpu_before": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 592 MiB, 7427 MiB, P0, 3, 16",
+    "gpu_ready": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 7712 MiB, 307 MiB, P3, 3, 16",
+    "capacity_events": [
+      [
+        3721,
+        3604
+      ],
+      [
+        3604,
+        3583
+      ]
+    ],
+    "hit_counts": [
+      341630,
+      403840
+    ]
+  },
+  {
+    "target": 131072,
+    "actual_context": 130864,
+    "generated": 1024,
+    "decode_tps": 93.47244662303402,
+    "prefill_tps": 3444.523701104709,
+    "expert_hit_pct": 82.58885542168674,
+    "draft_acceptance_pct": 72.7447216890595,
+    "initial_slots": 3721,
+    "final_slots": 3496,
+    "finish_reason": "length",
+    "elapsed_s": 49.76500000001397,
+    "available_ram_mib": 8620,
+    "gpu_before": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 592 MiB, 7427 MiB, P0, 3, 16",
+    "gpu_ready": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 7712 MiB, 307 MiB, P2, 3, 16",
+    "capacity_events": [
+      [
+        3721,
+        3517
+      ],
+      [
+        3517,
+        3496
+      ]
+    ],
+    "hit_counts": [
+      329034,
+      398400
+    ]
+  },
+  {
+    "target": 204800,
+    "actual_context": 204582,
+    "generated": 647,
+    "decode_tps": 90.68610274020604,
+    "prefill_tps": 3404.893425447743,
+    "expert_hit_pct": 82.84394654088051,
+    "draft_acceptance_pct": 86.82170542635659,
+    "initial_slots": 3721,
+    "final_slots": 3412,
+    "finish_reason": "stop",
+    "elapsed_s": 68.01600000000326,
+    "available_ram_mib": 8240,
+    "gpu_before": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 592 MiB, 7427 MiB, P0, 3, 16",
+    "gpu_ready": "NVIDIA GeForce RTX 3070, 617.42, 8192 MiB, 7712 MiB, 307 MiB, P3, 3, 16",
+    "capacity_events": [
+      [
+        3721,
+        3412
+      ]
+    ],
+    "hit_counts": [
+      210755,
+      254400
+    ]
+  }
+]

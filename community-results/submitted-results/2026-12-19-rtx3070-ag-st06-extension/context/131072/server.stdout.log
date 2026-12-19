@@ -1,0 +1,31 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    htt[local path removed]  openai+anthropic  stats htt[local path removed]
+[server] qwen4  resident-experts drafter=dflash2 adapt-every=1 adapt-swaps=96 adapt-decay=0.85 expert-profile=[local path removed] kv=nvfp4 kv-resident=16384 prefill=8192 ctx=262144 ple-io=direct reserve=256MiB suffix-draft=0 max-running=1 grammar=on spec=8 temp=1.0 top_p=0.95 top_k=20
+[server] engine log: [local path removed]
+[server] warning: this CPU has no AVX-512: the expert kernels run on AVX-2 (multi-token for the i-quant gate/up rows)
+[server] planning weight allocation
+[server] auto     ram-experts=10.9GB pool-affinity=auto pool=7
+[server] ram      floor 4.5 GiB (0.0 file cache) of 20.7 GiB free, 0.0 GiB experts on SSD, RAM copy target 7.2 GiB
+[server] loading model weights [=========>              ]   5.5/14.0 GiB  393 MB/s
+[server] loading model weights [=====================>  ]  12.5/14.0 GiB  389 MB/s
+[server] placed   ram 8.1GiB 36.5s
+[server] placed   cuda0 5.8GiB 37.2s
+[server] warning: prefill gemm: no one algorithm for a 4096 x 2048 product at every window width: cublasGemmEx runs every width (a chunk's bits may depend on its width)
+[server] loaded   14.0GiB 47.3s  cuda0=5.8GiB ram=8.2GiB
+[server] kv       0.2/0.6GiB cuda0 elastic slots=1 ceiling=262144
+[server] slots    slots 1 × up to 262144 ctx, others queue
+[server] weights  loaded, ctx=262144 images=off
+[server] thinking budget 496 tokens, output cap 1024 (answer-room auto)
+[server] s1 read  pp=24576/130864 3605t/s 7s
+[server] s1 read  pp=49152/130864 3651t/s 14s
+[server] s1 read  pp=73728/130864 3634t/s 20s
+[server] s1 read  pp=98304/130864 3591t/s 27s
+[server] s1 read  pp=122880/130864 3564t/s 35s
+[server] live | s1 tg=1/1024 | total --
+[server] live | s1 tg=130/1024 64.3t/s | total 64t/s
+[server] live | s1 tg=319/1024 78.3t/s | total 78t/s
+[server] thinking budget reached (496 tokens), wrapping up
+[server] live | s1 tg=524/1024 85.4t/s | total 85t/s
+[server] live | s1 tg=698/1024 85.3t/s | total 85t/s
+[server] live | s1 tg=908/1024 88.8t/s | total 89t/s
+[server] s1 done  pp=130864/0c 38.0s 3444t/s  tg=1024 92.0t/s acc=73% dl=3.4  ttft=38.1s  end=length  hit=79.7%  pcie=0.0%

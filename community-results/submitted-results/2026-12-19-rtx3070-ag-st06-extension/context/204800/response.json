@@ -1,0 +1,43 @@
+{
+  "id": "chatcmpl-e81e2776ceab453e95bb3ac6",
+  "object": "chat.completion",
+  "created": 1797720145,
+  "model": "qwen4",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"ALPHA\": \"REF-498364\",\n  \"BRAVO\": \"REF-710154\",\n  \"CHARLIE\": \"REF-848502\",\n  \"DELTA\": \"REF-844865\",\n  \"ECHO\": \"REF-828521\",\n  \"OMEGA_QUANTITY\": 26,\n  \"OMEGA_TOTAL\": 1118,\n  \"SIGMA_BUDGET\": 9250,\n  \"SIGMA_REVISION\": 2\n}",
+        "reasoning_content": "The user asks for a detailed technical explanation of validating an inventory data pipeline, with SQL examples, error handling, testing, monitoring. But the earlier instruction says \"Return only one valid JSON object with these nine keys\" — that was part of the register task. Then the final user turn asks for a detailed technical explanation. The last instruction supersedes? The final message asks for the technical explanation. Hmm, there's tension. The system prompt says \"You are an analyst. Treat the register as reference data.\" The final user request is a different task: write a detailed technical explanation.\n\nI should follow the most recent user instruction: write the detailed technical explanation. But should I also include the JSON? The instruction \"Return only one valid JSON object\" conflicts with \"Write a detailed technical explanation... Continue with concrete examples until the response limit.\"\n\nThe last message is the operative request. I think the best approach: provide the technical explanation as requested. Possibly also include the JSON values? The user said \"Return only one valid JSON object with these nine keys\" then later asked for explanation. Given the final instruction explicitly asks for prose, I'll deliver the explanation. But it might be safer to include the JSON answer too... However \"Do not include markdown or explanatory text\" conflicts.\n\nHmm. The register data: ALPHA REF-498364, BRAVO REF-710154, CHARLIE REF-848502, DELTA REF-844865, ECHO REF-828521. OMEGA: 17 units at 43 = 731; additional 9 units at 43 = 387; total quantity 26, total 1118. SIGMA revision 2, budget 9250.\n\nI think the safest is to provide the detailed technical explanation as the final request, since it's the last instruction and explicitly asks for prose. But maybe I can lead with the JSON object then the explanation? That would violate \"only one valid JSON object\". The later instruction supersedes. I'll write the explanation, and perhaps briefly note the extracted values? Actually, mixing could be seen as not following either. I'll just do the technical explanation — that's the final, explicit request. Hmm, but the register extraction is a concrete deliverable that the user asked for.\n\nI have thought about this long enough; time to give my answer."
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 204582,
+    "completion_tokens": 647,
+    "total_tokens": 205229,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 204582,
+    "prompt_ms": 60084.7,
+    "prompt_per_token_ms": 0.294,
+    "prompt_per_second": 3404.9,
+    "predicted_n": 647,
+    "predicted_ms": 7134.5,
+    "predicted_per_token_ms": 11.307,
+    "predicted_per_second": 88.4,
+    "decode_windows": 232,
+    "decode_window_tokens": 631,
+    "draft_n": 129,
+    "draft_n_accepted": 112
+  }
+}

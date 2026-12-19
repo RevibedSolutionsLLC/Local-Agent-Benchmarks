@@ -1,0 +1,1 @@
+Historical runner sources. Set BASALTERE_ROOT and BASALTERE_BENCH_ROOT to local installations and supply the engine, model, profiles, fixture, Python environment and GPU tools. Configure CUDA library search paths for the installation. These scripts launch benchmarks if executed. They were not executed during consolidation. AG-ST06.py is the pinned harness reference.

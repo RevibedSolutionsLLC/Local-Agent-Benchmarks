@@ -1,0 +1,696 @@
+{
+  "A": {
+    "benchmark": {
+      "test": "AG-ST06",
+      "context": 262144,
+      "initial_document_tokens": 181148,
+      "physical_ram_mib": 32702,
+      "completed_tasks": 100,
+      "passed_tasks": 100,
+      "failed_tasks": 0,
+      "api_calls": 340,
+      "tool_calls": 240,
+      "recovery_passes": 20,
+      "prompt_tokens": 67847302,
+      "cached_tokens": 67644445,
+      "generated_tokens": 19254,
+      "decode_ms": 226659.90000000023,
+      "drafted": 19655,
+      "accepted": 14961,
+      "maximum_prompt": 217369,
+      "minimum_free_ram_mib": 6973,
+      "consecutive_failures": 0,
+      "stop_reason": "Task limit",
+      "elapsed_seconds": 448.844,
+      "weighted_decode_tps": 84.95,
+      "cache_pct": 99.701,
+      "draft_acceptance_pct": 76.12
+    },
+    "prefill_tps": 979.1591347785226,
+    "decode_hit_pct": 77.37299610051993,
+    "initial_slots": {
+      "capacity": 3322
+    },
+    "pcie_probe_GBs": 12.9,
+    "resident_ram_gib": "10.89",
+    "model_load_s": "46.9",
+    "first_ttft_s": "57.5",
+    "gpu": {
+      "before": null,
+      "ready": {
+        "total_mib": 8192,
+        "used_mib": 7448,
+        "free_mib": 571
+      },
+      "start": {
+        "total_mib": 8192,
+        "used_mib": 7448,
+        "free_mib": 571
+      },
+      "end": {
+        "total_mib": 8192,
+        "used_mib": 7381,
+        "free_mib": 638
+      }
+    },
+    "ram_snapshots": {
+      "before": null,
+      "ready": null,
+      "end": null
+    }
+  },
+  "B": {
+    "benchmark": {
+      "test": "AG-ST06",
+      "context": 262144,
+      "initial_document_tokens": 181148,
+      "physical_ram_mib": 32702,
+      "completed_tasks": 100,
+      "passed_tasks": 100,
+      "failed_tasks": 0,
+      "api_calls": 340,
+      "tool_calls": 240,
+      "recovery_passes": 20,
+      "prompt_tokens": 67847302,
+      "cached_tokens": 67644076,
+      "generated_tokens": 19555,
+      "decode_ms": 231145.30000000002,
+      "drafted": 19937,
+      "accepted": 15199,
+      "maximum_prompt": 217369,
+      "minimum_free_ram_mib": 7147,
+      "consecutive_failures": 0,
+      "stop_reason": "Task limit",
+      "elapsed_seconds": 459.962,
+      "weighted_decode_tps": 84.6,
+      "cache_pct": 99.7005,
+      "draft_acceptance_pct": 76.24
+    },
+    "prefill_tps": 954.0858003999888,
+    "decode_hit_pct": 77.07774222755758,
+    "initial_slots": {
+      "capacity": 3310
+    },
+    "pcie_probe_GBs": 12.9,
+    "resident_ram_gib": "10.85",
+    "model_load_s": "46.7",
+    "first_ttft_s": "57.6",
+    "gpu": {
+      "before": null,
+      "ready": {
+        "total_mib": 8192,
+        "used_mib": 7448,
+        "free_mib": 571
+      },
+      "start": {
+        "total_mib": 8192,
+        "used_mib": 7448,
+        "free_mib": 571
+      },
+      "end": {
+        "total_mib": 8192,
+        "used_mib": 7392,
+        "free_mib": 627
+      }
+    },
+    "ram_snapshots": {
+      "before": null,
+      "ready": null,
+      "end": null
+    }
+  },
+  "C": {
+    "benchmark": {
+      "test": "AG-ST06",
+      "context": 262144,
+      "initial_document_tokens": 181148,
+      "physical_ram_mib": 32702,
+      "completed_tasks": 100,
+      "passed_tasks": 100,
+      "failed_tasks": 0,
+      "api_calls": 340,
+      "tool_calls": 240,
+      "recovery_passes": 20,
+      "prompt_tokens": 67576742,
+      "cached_tokens": 67373107,
+      "generated_tokens": 18298,
+      "decode_ms": 333614.9999999999,
+      "drafted": 18029,
+      "accepted": 14533,
+      "maximum_prompt": 215785,
+      "minimum_free_ram_mib": 6048,
+      "consecutive_failures": 0,
+      "stop_reason": "Task limit",
+      "elapsed_seconds": 582.037,
+      "weighted_decode_tps": 54.85,
+      "cache_pct": 99.6987,
+      "draft_acceptance_pct": 80.61
+    },
+    "prefill_tps": 882.7294366111097,
+    "decode_hit_pct": 42.37426337262013,
+    "initial_slots": {
+      "capacity": 3333
+    },
+    "pcie_probe_GBs": 12.9,
+    "resident_ram_gib": "10.45",
+    "model_load_s": "46.8",
+    "first_ttft_s": "57.7",
+    "gpu": {
+      "before": null,
+      "ready": {
+        "total_mib": 8192,
+        "used_mib": 7448,
+        "free_mib": 571
+      },
+      "start": {
+        "total_mib": 8192,
+        "used_mib": 7448,
+        "free_mib": 571
+      },
+      "end": {
+        "total_mib": 8192,
+        "used_mib": 7393,
+        "free_mib": 626
+      }
+    },
+    "ram_snapshots": {
+      "before": null,
+      "ready": null,
+      "end": null
+    }
+  },
+  "D": {
+    "benchmark": {
+      "test": "AG-ST06",
+      "context": 262144,
+      "initial_document_tokens": 181148,
+      "physical_ram_mib": 32702,
+      "completed_tasks": 100,
+      "passed_tasks": 100,
+      "failed_tasks": 0,
+      "api_calls": 340,
+      "tool_calls": 240,
+      "recovery_passes": 20,
+      "prompt_tokens": 67847302,
+      "cached_tokens": 67643857,
+      "generated_tokens": 19721,
+      "decode_ms": 454238.1,
+      "drafted": 20021,
+      "accepted": 15355,
+      "maximum_prompt": 217369,
+      "minimum_free_ram_mib": 6730,
+      "consecutive_failures": 0,
+      "stop_reason": "Task limit",
+      "elapsed_seconds": 751.39,
+      "weighted_decode_tps": 43.42,
+      "cache_pct": 99.7001,
+      "draft_acceptance_pct": 76.69
+    },
+    "prefill_tps": 728.2064241232852,
+    "decode_hit_pct": 24.30405035854637,
+    "initial_slots": {
+      "capacity": 3326
+    },
+    "pcie_probe_GBs": 10.1,
+    "resident_ram_gib": "10.29",
+    "model_load_s": "47.4",
+    "first_ttft_s": "79.6",
+    "gpu": {
+      "before": null,
+      "ready": {
+        "total_mib": 8192,
+        "used_mib": 7449,
+        "free_mib": 570
+      },
+      "start": {
+        "total_mib": 8192,
+        "used_mib": 7449,
+        "free_mib": 570
+      },
+      "end": {
+        "total_mib": 8192,
+        "used_mib": 7394,
+        "free_mib": 625
+      }
+    },
+    "ram_snapshots": {
+      "before": null,
+      "ready": null,
+      "end": null
+    }
+  },
+  "E": {
+    "benchmark": {
+      "test": "AG-ST06",
+      "context": 262144,
+      "initial_document_tokens": 181148,
+      "physical_ram_mib": 32702,
+      "completed_tasks": 100,
+      "passed_tasks": 100,
+      "failed_tasks": 0,
+      "api_calls": 340,
+      "tool_calls": 240,
+      "recovery_passes": 20,
+      "prompt_tokens": 67847302,
+      "cached_tokens": 67644228,
+      "generated_tokens": 19438,
+      "decode_ms": 222445.49999999997,
+      "drafted": 19773,
+      "accepted": 15103,
+      "maximum_prompt": 217369,
+      "minimum_free_ram_mib": 5590,
+      "consecutive_failures": 0,
+      "stop_reason": "Task limit",
+      "elapsed_seconds": 433.695,
+      "weighted_decode_tps": 87.38,
+      "cache_pct": 99.7007,
+      "draft_acceptance_pct": 76.38
+    },
+    "tasks_per_min": 13.83460727008612,
+    "prefill_tokens": 203074,
+    "prefill_ms": 194717.09999999986,
+    "prefill_tps": 1042.9181617844563,
+    "decode_hits": 6196997,
+    "decode_lookups": 7798720,
+    "decode_misses": 1601723,
+    "decode_hit_pct": 79.46171935907431,
+    "initial_slots": {
+      "filled": 3566,
+      "capacity": 3566,
+      "profile_prefill_MB": 4183
+    },
+    "resident": {
+      "pinned_experts_GiB": 10.63,
+      "adaptive": "on"
+    },
+    "capacity_events": [
+      [
+        3566,
+        3303
+      ],
+      [
+        3303,
+        3240
+      ],
+      [
+        3240,
+        3219
+      ],
+      [
+        3219,
+        3219
+      ],
+      [
+        3219,
+        3219
+      ]
+    ],
+    "logged_swap_windows": [
+      [
+        2000,
+        62104,
+        718
+      ],
+      [
+        4000,
+        63224,
+        721
+      ]
+    ],
+    "pcie_probe_GBs": 12.9,
+    "model_load_s": 47.9,
+    "first_ttft_s": 57.8,
+    "run_dir": "[local path removed]",
+    "native_log": "[local path removed]",
+    "gpu": {
+      "before": {
+        "total_mib": 8192,
+        "used_mib": 785,
+        "free_mib": 7234
+      },
+      "ready": {
+        "total_mib": 8192,
+        "used_mib": 7674,
+        "free_mib": 345
+      },
+      "start": null,
+      "end": {
+        "total_mib": 8192,
+        "used_mib": 7662,
+        "free_mib": 357
+      }
+    },
+    "ram_snapshots": {
+      "before": null,
+      "ready": null,
+      "end": null
+    }
+  },
+  "F": {
+    "benchmark": {
+      "test": "AG-ST06",
+      "context": 262144,
+      "initial_document_tokens": 181148,
+      "physical_ram_mib": 32702,
+      "completed_tasks": 100,
+      "passed_tasks": 100,
+      "failed_tasks": 0,
+      "api_calls": 340,
+      "tool_calls": 240,
+      "recovery_passes": 20,
+      "prompt_tokens": 67847302,
+      "cached_tokens": 67644521,
+      "generated_tokens": 19206,
+      "decode_ms": 217481.19999999987,
+      "drafted": 19490,
+      "accepted": 15005,
+      "maximum_prompt": 217369,
+      "minimum_free_ram_mib": 5838,
+      "consecutive_failures": 0,
+      "stop_reason": "Task limit",
+      "elapsed_seconds": 430.244,
+      "weighted_decode_tps": 88.31,
+      "cache_pct": 99.7011,
+      "draft_acceptance_pct": 76.99
+    },
+    "tasks_per_min": 13.945575069030596,
+    "prefill_tokens": 202781,
+    "prefill_ms": 196675.29999999996,
+    "prefill_tps": 1031.0445693994113,
+    "decode_hits": 6122509,
+    "decode_lookups": 7674880,
+    "decode_misses": 1552371,
+    "decode_hit_pct": 79.77335150517011,
+    "initial_slots": {
+      "filled": 3529,
+      "capacity": 3529,
+      "profile_prefill_MB": 4162
+    },
+    "resident": {
+      "pinned_experts_GiB": 10.62,
+      "adaptive": "on"
+    },
+    "capacity_events": [
+      [
+        3529,
+        3264
+      ],
+      [
+        3264,
+        3242
+      ],
+      [
+        3242,
+        3222
+      ],
+      [
+        3222,
+        3222
+      ],
+      [
+        3222,
+        3222
+      ]
+    ],
+    "logged_swap_windows": [
+      [
+        2000,
+        61783,
+        718
+      ],
+      [
+        4000,
+        61570,
+        723
+      ]
+    ],
+    "pcie_probe_GBs": 12.9,
+    "model_load_s": 47.1,
+    "first_ttft_s": 57.8,
+    "run_dir": "[local path removed]",
+    "native_log": "[local path removed]",
+    "gpu": {
+      "before": {
+        "total_mib": 8192,
+        "used_mib": 886,
+        "free_mib": 7133
+      },
+      "ready": {
+        "total_mib": 8192,
+        "used_mib": 7686,
+        "free_mib": 333
+      },
+      "start": null,
+      "end": {
+        "total_mib": 8192,
+        "used_mib": 7649,
+        "free_mib": 370
+      }
+    },
+    "ram_snapshots": {
+      "before": null,
+      "ready": null,
+      "end": null
+    }
+  },
+  "G": {
+    "benchmark": {
+      "test": "AG-ST06",
+      "context": 262144,
+      "initial_document_tokens": 181148,
+      "physical_ram_mib": 32702,
+      "completed_tasks": 100,
+      "passed_tasks": 100,
+      "failed_tasks": 0,
+      "api_calls": 340,
+      "tool_calls": 240,
+      "recovery_passes": 20,
+      "prompt_tokens": 67847302,
+      "cached_tokens": 67643799,
+      "generated_tokens": 19737,
+      "decode_ms": 206444.10000000024,
+      "drafted": 20196,
+      "accepted": 15326,
+      "maximum_prompt": 217369,
+      "minimum_free_ram_mib": 7991,
+      "consecutive_failures": 0,
+      "stop_reason": "Task limit",
+      "elapsed_seconds": 408.395,
+      "weighted_decode_tps": 95.6,
+      "cache_pct": 99.7001,
+      "draft_acceptance_pct": 75.89
+    },
+    "complete": true,
+    "tasks_per_min": 14.69165881071022,
+    "prefill_tokens": 203503,
+    "prefill_ms": 186865.00000000015,
+    "prefill_tps": 1089.0375404703923,
+    "decode_hits": 6427511,
+    "decode_lookups": 7959680,
+    "decode_misses": 1532169,
+    "decode_hit_pct": 80.75087189434751,
+    "initial_slots": {
+      "filled": 3810,
+      "capacity": 3810,
+      "profile_prefill_MB": 4464
+    },
+    "resident": {
+      "pinned_experts_GiB": 10.36,
+      "adaptive": "on"
+    },
+    "capacity_events": [
+      [
+        3810,
+        3458
+      ],
+      [
+        3458,
+        3434
+      ],
+      [
+        3434,
+        3411
+      ],
+      [
+        3411,
+        3411
+      ],
+      [
+        3411,
+        3411
+      ]
+    ],
+    "logged_swap_windows": [
+      [
+        2000,
+        61170,
+        715
+      ],
+      [
+        4000,
+        63965,
+        717
+      ]
+    ],
+    "pcie_probe_GBs": 12.9,
+    "model_load_s": 47.0,
+    "first_ttft_s": 53.7,
+    "run_dir": "[local path removed]",
+    "native_log": "[local path removed]",
+    "gpu": {
+      "before": {
+        "total_mib": 8192,
+        "used_mib": 529,
+        "free_mib": 7490
+      },
+      "ready": {
+        "total_mib": 8192,
+        "used_mib": 7774,
+        "free_mib": 245
+      },
+      "start": null,
+      "end": {
+        "total_mib": 8192,
+        "used_mib": 7650,
+        "free_mib": 369
+      }
+    },
+    "ram_snapshots": {
+      "before": {
+        "total_mib": 32702,
+        "available_mib": 25711,
+        "load_pct": 21
+      },
+      "ready": {
+        "total_mib": 32702,
+        "available_mib": 9562,
+        "load_pct": 70
+      },
+      "end": {
+        "total_mib": 32702,
+        "available_mib": 8247,
+        "load_pct": 74
+      }
+    }
+  },
+  "H": {
+    "benchmark": {
+      "test": "AG-ST06",
+      "context": 262144,
+      "initial_document_tokens": 181148,
+      "physical_ram_mib": 32702,
+      "completed_tasks": 100,
+      "passed_tasks": 99,
+      "failed_tasks": 1,
+      "api_calls": 338,
+      "tool_calls": 238,
+      "recovery_passes": 20,
+      "prompt_tokens": 67410957,
+      "cached_tokens": 67207708,
+      "generated_tokens": 19431,
+      "decode_ms": 195597.69999999995,
+      "drafted": 19790,
+      "accepted": 15106,
+      "maximum_prompt": 217040,
+      "minimum_free_ram_mib": 6430,
+      "consecutive_failures": 0,
+      "stop_reason": "Task limit",
+      "elapsed_seconds": 397.901,
+      "weighted_decode_tps": 99.34,
+      "cache_pct": 99.6985,
+      "draft_acceptance_pct": 76.33
+    },
+    "complete": true,
+    "tasks_per_min": 14.928336445497749,
+    "prefill_tokens": 203249,
+    "prefill_ms": 188275.19999999978,
+    "prefill_tps": 1079.531451832213,
+    "decode_hits": 6318130,
+    "decode_lookups": 7811520,
+    "decode_misses": 1493390,
+    "decode_hit_pct": 80.8822098644054,
+    "initial_slots": {
+      "filled": 3729,
+      "capacity": 3729,
+      "profile_prefill_MB": 4399
+    },
+    "resident": {
+      "pinned_experts_GiB": 10.41,
+      "adaptive": "on"
+    },
+    "capacity_events": [
+      [
+        3729,
+        3434
+      ],
+      [
+        3434,
+        3412
+      ],
+      [
+        3412,
+        3391
+      ],
+      [
+        3391,
+        3391
+      ],
+      [
+        3391,
+        3391
+      ]
+    ],
+    "logged_swap_windows": [
+      [
+        2000,
+        61488,
+        719
+      ],
+      [
+        4000,
+        62491,
+        722
+      ]
+    ],
+    "pcie_probe_GBs": 12.9,
+    "model_load_s": 47.1,
+    "first_ttft_s": 53.5,
+    "run_dir": "[local path removed]",
+    "native_log": "[local path removed]",
+    "gpu": {
+      "before": {
+        "total_mib": 8192,
+        "used_mib": 582,
+        "free_mib": 7437
+      },
+      "ready": {
+        "total_mib": 8192,
+        "used_mib": 7717,
+        "free_mib": 302
+      },
+      "start": null,
+      "end": {
+        "total_mib": 8192,
+        "used_mib": 7649,
+        "free_mib": 370
+      }
+    },
+    "ram_snapshots": {
+      "before": {
+        "total_mib": 32702,
+        "available_mib": 25815,
+        "load_pct": 21
+      },
+      "ready": {
+        "total_mib": 32702,
+        "available_mib": 9657,
+        "load_pct": 70
+      },
+      "end": {
+        "total_mib": 32702,
+        "available_mib": 6451,
+        "load_pct": 80
+      }
+    }
+  }
+}

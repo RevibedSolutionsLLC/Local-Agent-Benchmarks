@@ -1,0 +1,26 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    htt[local path removed]  openai+anthropic  stats htt[local path removed]
+[server] qwen4  resident-experts drafter=dflash2 adapt-every=1 adapt-swaps=96 adapt-decay=0.85 expert-profile=[local path removed] kv=nvfp4 kv-resident=16384 prefill=8192 ctx=262144 ple-io=direct reserve=256MiB suffix-draft=0 max-running=1 grammar=on spec=8 temp=1.0 top_p=0.95 top_k=20
+[server] engine log: [local path removed]
+[server] warning: this CPU has no AVX-512: the expert kernels run on AVX-2 (multi-token for the i-quant gate/up rows)
+[server] planning weight allocation
+[server] auto     ram-experts=10.9GB pool-affinity=auto pool=7
+[server] ram      floor 4.5 GiB (0.0 file cache) of 20.7 GiB free, 0.0 GiB experts on SSD, RAM copy target 7.2 GiB
+[server] loading model weights [=========>              ]   5.5/14.0 GiB  409 MB/s
+[server] loading model weights [=====================>  ]  12.6/14.0 GiB  385 MB/s
+[server] placed   ram 8.2GiB 36.4s
+[server] placed   cuda0 5.8GiB 37.4s
+[server] warning: prefill gemm: no one algorithm for a 4096 x 2048 product at every window width: cublasGemmEx runs every width (a chunk's bits may depend on its width)
+[server] loaded   14.0GiB 47.5s  cuda0=5.8GiB ram=8.2GiB
+[server] kv       0.2/0.6GiB cuda0 elastic slots=1 ceiling=262144
+[server] slots    slots 1 × up to 262144 ctx, others queue
+[server] weights  loaded, ctx=262144 images=off
+[server] thinking budget 496 tokens, output cap 1024 (answer-room auto)
+[server] live | s1 tg=1/1024 | total --
+[server] live | s1 tg=191/1024 94.2t/s | total 94t/s
+[server] live | s1 tg=393/1024 97.2t/s | total 97t/s
+[server] thinking budget reached (496 tokens), wrapping up
+[server] live | s1 tg=582/1024 95.8t/s | total 96t/s
+[server] live | s1 tg=781/1024 96.4t/s | total 96t/s
+[server] live | s1 tg=979/1024 96.7t/s | total 97t/s
+[server] s1 done  pp=8129/0c 3.3s 2454t/s  tg=1024 95.3t/s acc=66% dl=2.5  ttft=3.4s  end=length  hit=84.5%  pcie=0.0%

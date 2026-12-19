@@ -1,0 +1,2908 @@
+{
+  "sha256": [
+    "ac2ea85465dc54f66cd829cc1d9bbfb322978048c5c14a6d506136bb38c5a40b",
+    "e20196a622ea42d374d2c8dd18ec96b9c0c31f2c33503b46b75fbbb03962f394"
+  ],
+  "header": [
+    1,
+    40,
+    256,
+    10240,
+    10240
+  ],
+  "inverse_verified": true,
+  "global_spearman": 0.3164035288095215,
+  "layer_spearman": [
+    {
+      "layer": 0,
+      "spearman": 0.5484864957656215
+    },
+    {
+      "layer": 1,
+      "spearman": 0.484971532387274
+    },
+    {
+      "layer": 2,
+      "spearman": 0.4908088235294118
+    },
+    {
+      "layer": 3,
+      "spearman": 0.39579852368963153
+    },
+    {
+      "layer": 4,
+      "spearman": 0.35891150720988785
+    },
+    {
+      "layer": 5,
+      "spearman": 0.301998455024033
+    },
+    {
+      "layer": 6,
+      "spearman": 0.11543330853742273
+    },
+    {
+      "layer": 7,
+      "spearman": 0.1749299038681621
+    },
+    {
+      "layer": 8,
+      "spearman": 0.24082169832913713
+    },
+    {
+      "layer": 9,
+      "spearman": 0.40752603570611123
+    },
+    {
+      "layer": 10,
+      "spearman": 0.18542572671091784
+    },
+    {
+      "layer": 11,
+      "spearman": 0.36650334744792856
+    },
+    {
+      "layer": 12,
+      "spearman": 0.4590302414740215
+    },
+    {
+      "layer": 13,
+      "spearman": 0.3850409132524605
+    },
+    {
+      "layer": 14,
+      "spearman": 0.39820468070496684
+    },
+    {
+      "layer": 15,
+      "spearman": 0.003928959716182234
+    },
+    {
+      "layer": 16,
+      "spearman": 0.046215524147402154
+    },
+    {
+      "layer": 17,
+      "spearman": 0.26436970702677953
+    },
+    {
+      "layer": 18,
+      "spearman": 0.3828922522316319
+    },
+    {
+      "layer": 19,
+      "spearman": -0.11545119020370787
+    },
+    {
+      "layer": 20,
+      "spearman": -0.07356159876401924
+    },
+    {
+      "layer": 21,
+      "spearman": 0.016262302586404265
+    },
+    {
+      "layer": 22,
+      "spearman": 0.22593270771343554
+    },
+    {
+      "layer": 23,
+      "spearman": 0.15012445639734495
+    },
+    {
+      "layer": 24,
+      "spearman": 0.05254348821240562
+    },
+    {
+      "layer": 25,
+      "spearman": 0.15252203021286337
+    },
+    {
+      "layer": 26,
+      "spearman": 0.4411593041886015
+    },
+    {
+      "layer": 27,
+      "spearman": 0.09854514763103683
+    },
+    {
+      "layer": 28,
+      "spearman": 0.37765006294346537
+    },
+    {
+      "layer": 29,
+      "spearman": 0.4806348706797894
+    },
+    {
+      "layer": 30,
+      "spearman": 0.4448679617761502
+    },
+    {
+      "layer": 31,
+      "spearman": 0.23365830281528954
+    },
+    {
+      "layer": 32,
+      "spearman": 0.38854858091096356
+    },
+    {
+      "layer": 33,
+      "spearman": 0.352284561684596
+    },
+    {
+      "layer": 34,
+      "spearman": 0.5382288567177844
+    },
+    {
+      "layer": 35,
+      "spearman": 0.5662594415197986
+    },
+    {
+      "layer": 36,
+      "spearman": 0.5687442778667887
+    },
+    {
+      "layer": 37,
+      "spearman": 0.5616130693522545
+    },
+    {
+      "layer": 38,
+      "spearman": 0.5320410849164569
+    },
+    {
+      "layer": 39,
+      "spearman": 0.5224829766536965
+    }
+  ],
+  "prefixes": [
+    {
+      "global_prefix": 256,
+      "intersection": 6,
+      "union": 506,
+      "overlap_fraction": 0.0234375,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 6,
+          "trained": 1,
+          "intersection": 0
+        },
+        {
+          "layer": 1,
+          "bundled": 5,
+          "trained": 3,
+          "intersection": 0
+        },
+        {
+          "layer": 2,
+          "bundled": 5,
+          "trained": 6,
+          "intersection": 0
+        },
+        {
+          "layer": 3,
+          "bundled": 4,
+          "trained": 3,
+          "intersection": 1
+        },
+        {
+          "layer": 4,
+          "bundled": 4,
+          "trained": 10,
+          "intersection": 0
+        },
+        {
+          "layer": 5,
+          "bundled": 5,
+          "trained": 9,
+          "intersection": 0
+        },
+        {
+          "layer": 6,
+          "bundled": 6,
+          "trained": 6,
+          "intersection": 0
+        },
+        {
+          "layer": 7,
+          "bundled": 4,
+          "trained": 6,
+          "intersection": 1
+        },
+        {
+          "layer": 8,
+          "bundled": 8,
+          "trained": 5,
+          "intersection": 0
+        },
+        {
+          "layer": 9,
+          "bundled": 5,
+          "trained": 5,
+          "intersection": 1
+        },
+        {
+          "layer": 10,
+          "bundled": 8,
+          "trained": 4,
+          "intersection": 0
+        },
+        {
+          "layer": 11,
+          "bundled": 8,
+          "trained": 5,
+          "intersection": 1
+        },
+        {
+          "layer": 12,
+          "bundled": 10,
+          "trained": 7,
+          "intersection": 0
+        },
+        {
+          "layer": 13,
+          "bundled": 7,
+          "trained": 6,
+          "intersection": 0
+        },
+        {
+          "layer": 14,
+          "bundled": 6,
+          "trained": 1,
+          "intersection": 0
+        },
+        {
+          "layer": 15,
+          "bundled": 10,
+          "trained": 7,
+          "intersection": 0
+        },
+        {
+          "layer": 16,
+          "bundled": 7,
+          "trained": 5,
+          "intersection": 0
+        },
+        {
+          "layer": 17,
+          "bundled": 11,
+          "trained": 7,
+          "intersection": 1
+        },
+        {
+          "layer": 18,
+          "bundled": 7,
+          "trained": 3,
+          "intersection": 0
+        },
+        {
+          "layer": 19,
+          "bundled": 6,
+          "trained": 8,
+          "intersection": 0
+        },
+        {
+          "layer": 20,
+          "bundled": 8,
+          "trained": 1,
+          "intersection": 0
+        },
+        {
+          "layer": 21,
+          "bundled": 3,
+          "trained": 6,
+          "intersection": 0
+        },
+        {
+          "layer": 22,
+          "bundled": 10,
+          "trained": 2,
+          "intersection": 0
+        },
+        {
+          "layer": 23,
+          "bundled": 8,
+          "trained": 5,
+          "intersection": 0
+        },
+        {
+          "layer": 24,
+          "bundled": 5,
+          "trained": 8,
+          "intersection": 0
+        },
+        {
+          "layer": 25,
+          "bundled": 5,
+          "trained": 4,
+          "intersection": 0
+        },
+        {
+          "layer": 26,
+          "bundled": 8,
+          "trained": 6,
+          "intersection": 0
+        },
+        {
+          "layer": 27,
+          "bundled": 5,
+          "trained": 8,
+          "intersection": 0
+        },
+        {
+          "layer": 28,
+          "bundled": 7,
+          "trained": 7,
+          "intersection": 0
+        },
+        {
+          "layer": 29,
+          "bundled": 5,
+          "trained": 10,
+          "intersection": 0
+        },
+        {
+          "layer": 30,
+          "bundled": 8,
+          "trained": 10,
+          "intersection": 0
+        },
+        {
+          "layer": 31,
+          "bundled": 6,
+          "trained": 10,
+          "intersection": 0
+        },
+        {
+          "layer": 32,
+          "bundled": 4,
+          "trained": 9,
+          "intersection": 0
+        },
+        {
+          "layer": 33,
+          "bundled": 2,
+          "trained": 10,
+          "intersection": 0
+        },
+        {
+          "layer": 34,
+          "bundled": 7,
+          "trained": 10,
+          "intersection": 0
+        },
+        {
+          "layer": 35,
+          "bundled": 5,
+          "trained": 9,
+          "intersection": 0
+        },
+        {
+          "layer": 36,
+          "bundled": 8,
+          "trained": 10,
+          "intersection": 0
+        },
+        {
+          "layer": 37,
+          "bundled": 9,
+          "trained": 9,
+          "intersection": 0
+        },
+        {
+          "layer": 38,
+          "bundled": 4,
+          "trained": 9,
+          "intersection": 1
+        },
+        {
+          "layer": 39,
+          "bundled": 7,
+          "trained": 6,
+          "intersection": 0
+        }
+      ]
+    },
+    {
+      "global_prefix": 1024,
+      "intersection": 84,
+      "union": 1964,
+      "overlap_fraction": 0.08203125,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 25,
+          "trained": 19,
+          "intersection": 4
+        },
+        {
+          "layer": 1,
+          "bundled": 25,
+          "trained": 25,
+          "intersection": 2
+        },
+        {
+          "layer": 2,
+          "bundled": 24,
+          "trained": 31,
+          "intersection": 3
+        },
+        {
+          "layer": 3,
+          "bundled": 17,
+          "trained": 26,
+          "intersection": 3
+        },
+        {
+          "layer": 4,
+          "bundled": 25,
+          "trained": 32,
+          "intersection": 2
+        },
+        {
+          "layer": 5,
+          "bundled": 20,
+          "trained": 34,
+          "intersection": 4
+        },
+        {
+          "layer": 6,
+          "bundled": 25,
+          "trained": 19,
+          "intersection": 1
+        },
+        {
+          "layer": 7,
+          "bundled": 22,
+          "trained": 21,
+          "intersection": 4
+        },
+        {
+          "layer": 8,
+          "bundled": 25,
+          "trained": 23,
+          "intersection": 2
+        },
+        {
+          "layer": 9,
+          "bundled": 20,
+          "trained": 24,
+          "intersection": 4
+        },
+        {
+          "layer": 10,
+          "bundled": 28,
+          "trained": 22,
+          "intersection": 1
+        },
+        {
+          "layer": 11,
+          "bundled": 22,
+          "trained": 27,
+          "intersection": 2
+        },
+        {
+          "layer": 12,
+          "bundled": 28,
+          "trained": 32,
+          "intersection": 3
+        },
+        {
+          "layer": 13,
+          "bundled": 25,
+          "trained": 24,
+          "intersection": 2
+        },
+        {
+          "layer": 14,
+          "bundled": 20,
+          "trained": 27,
+          "intersection": 0
+        },
+        {
+          "layer": 15,
+          "bundled": 29,
+          "trained": 20,
+          "intersection": 0
+        },
+        {
+          "layer": 16,
+          "bundled": 29,
+          "trained": 23,
+          "intersection": 1
+        },
+        {
+          "layer": 17,
+          "bundled": 28,
+          "trained": 21,
+          "intersection": 2
+        },
+        {
+          "layer": 18,
+          "bundled": 19,
+          "trained": 22,
+          "intersection": 2
+        },
+        {
+          "layer": 19,
+          "bundled": 25,
+          "trained": 24,
+          "intersection": 0
+        },
+        {
+          "layer": 20,
+          "bundled": 27,
+          "trained": 16,
+          "intersection": 1
+        },
+        {
+          "layer": 21,
+          "bundled": 32,
+          "trained": 21,
+          "intersection": 0
+        },
+        {
+          "layer": 22,
+          "bundled": 25,
+          "trained": 25,
+          "intersection": 2
+        },
+        {
+          "layer": 23,
+          "bundled": 28,
+          "trained": 24,
+          "intersection": 1
+        },
+        {
+          "layer": 24,
+          "bundled": 33,
+          "trained": 22,
+          "intersection": 1
+        },
+        {
+          "layer": 25,
+          "bundled": 19,
+          "trained": 26,
+          "intersection": 1
+        },
+        {
+          "layer": 26,
+          "bundled": 23,
+          "trained": 35,
+          "intersection": 2
+        },
+        {
+          "layer": 27,
+          "bundled": 33,
+          "trained": 24,
+          "intersection": 0
+        },
+        {
+          "layer": 28,
+          "bundled": 28,
+          "trained": 30,
+          "intersection": 3
+        },
+        {
+          "layer": 29,
+          "bundled": 27,
+          "trained": 35,
+          "intersection": 3
+        },
+        {
+          "layer": 30,
+          "bundled": 26,
+          "trained": 34,
+          "intersection": 1
+        },
+        {
+          "layer": 31,
+          "bundled": 28,
+          "trained": 22,
+          "intersection": 0
+        },
+        {
+          "layer": 32,
+          "bundled": 24,
+          "trained": 22,
+          "intersection": 2
+        },
+        {
+          "layer": 33,
+          "bundled": 31,
+          "trained": 25,
+          "intersection": 2
+        },
+        {
+          "layer": 34,
+          "bundled": 22,
+          "trained": 22,
+          "intersection": 2
+        },
+        {
+          "layer": 35,
+          "bundled": 23,
+          "trained": 35,
+          "intersection": 4
+        },
+        {
+          "layer": 36,
+          "bundled": 22,
+          "trained": 27,
+          "intersection": 2
+        },
+        {
+          "layer": 37,
+          "bundled": 29,
+          "trained": 29,
+          "intersection": 7
+        },
+        {
+          "layer": 38,
+          "bundled": 34,
+          "trained": 24,
+          "intersection": 6
+        },
+        {
+          "layer": 39,
+          "bundled": 29,
+          "trained": 30,
+          "intersection": 2
+        }
+      ]
+    },
+    {
+      "global_prefix": 2993,
+      "intersection": 1319,
+      "union": 4667,
+      "overlap_fraction": 0.4406949548947544,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 96,
+          "trained": 98,
+          "intersection": 54
+        },
+        {
+          "layer": 1,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 48
+        },
+        {
+          "layer": 2,
+          "bundled": 97,
+          "trained": 96,
+          "intersection": 61
+        },
+        {
+          "layer": 3,
+          "bundled": 66,
+          "trained": 66,
+          "intersection": 35
+        },
+        {
+          "layer": 4,
+          "bundled": 89,
+          "trained": 92,
+          "intersection": 49
+        },
+        {
+          "layer": 5,
+          "bundled": 87,
+          "trained": 88,
+          "intersection": 44
+        },
+        {
+          "layer": 6,
+          "bundled": 75,
+          "trained": 70,
+          "intersection": 24
+        },
+        {
+          "layer": 7,
+          "bundled": 83,
+          "trained": 82,
+          "intersection": 35
+        },
+        {
+          "layer": 8,
+          "bundled": 85,
+          "trained": 83,
+          "intersection": 38
+        },
+        {
+          "layer": 9,
+          "bundled": 70,
+          "trained": 71,
+          "intersection": 34
+        },
+        {
+          "layer": 10,
+          "bundled": 57,
+          "trained": 58,
+          "intersection": 14
+        },
+        {
+          "layer": 11,
+          "bundled": 67,
+          "trained": 68,
+          "intersection": 30
+        },
+        {
+          "layer": 12,
+          "bundled": 71,
+          "trained": 71,
+          "intersection": 32
+        },
+        {
+          "layer": 13,
+          "bundled": 68,
+          "trained": 65,
+          "intersection": 32
+        },
+        {
+          "layer": 14,
+          "bundled": 78,
+          "trained": 83,
+          "intersection": 39
+        },
+        {
+          "layer": 15,
+          "bundled": 64,
+          "trained": 66,
+          "intersection": 13
+        },
+        {
+          "layer": 16,
+          "bundled": 63,
+          "trained": 63,
+          "intersection": 14
+        },
+        {
+          "layer": 17,
+          "bundled": 57,
+          "trained": 56,
+          "intersection": 14
+        },
+        {
+          "layer": 18,
+          "bundled": 87,
+          "trained": 89,
+          "intersection": 47
+        },
+        {
+          "layer": 19,
+          "bundled": 61,
+          "trained": 54,
+          "intersection": 6
+        },
+        {
+          "layer": 20,
+          "bundled": 65,
+          "trained": 64,
+          "intersection": 15
+        },
+        {
+          "layer": 21,
+          "bundled": 78,
+          "trained": 79,
+          "intersection": 24
+        },
+        {
+          "layer": 22,
+          "bundled": 63,
+          "trained": 65,
+          "intersection": 24
+        },
+        {
+          "layer": 23,
+          "bundled": 73,
+          "trained": 73,
+          "intersection": 27
+        },
+        {
+          "layer": 24,
+          "bundled": 73,
+          "trained": 70,
+          "intersection": 19
+        },
+        {
+          "layer": 25,
+          "bundled": 74,
+          "trained": 74,
+          "intersection": 28
+        },
+        {
+          "layer": 26,
+          "bundled": 90,
+          "trained": 90,
+          "intersection": 55
+        },
+        {
+          "layer": 27,
+          "bundled": 83,
+          "trained": 82,
+          "intersection": 25
+        },
+        {
+          "layer": 28,
+          "bundled": 72,
+          "trained": 73,
+          "intersection": 34
+        },
+        {
+          "layer": 29,
+          "bundled": 81,
+          "trained": 82,
+          "intersection": 44
+        },
+        {
+          "layer": 30,
+          "bundled": 73,
+          "trained": 72,
+          "intersection": 36
+        },
+        {
+          "layer": 31,
+          "bundled": 70,
+          "trained": 71,
+          "intersection": 24
+        },
+        {
+          "layer": 32,
+          "bundled": 77,
+          "trained": 75,
+          "intersection": 41
+        },
+        {
+          "layer": 33,
+          "bundled": 80,
+          "trained": 80,
+          "intersection": 35
+        },
+        {
+          "layer": 34,
+          "bundled": 66,
+          "trained": 66,
+          "intersection": 31
+        },
+        {
+          "layer": 35,
+          "bundled": 81,
+          "trained": 81,
+          "intersection": 42
+        },
+        {
+          "layer": 36,
+          "bundled": 62,
+          "trained": 63,
+          "intersection": 32
+        },
+        {
+          "layer": 37,
+          "bundled": 72,
+          "trained": 72,
+          "intersection": 38
+        },
+        {
+          "layer": 38,
+          "bundled": 79,
+          "trained": 82,
+          "intersection": 39
+        },
+        {
+          "layer": 39,
+          "bundled": 78,
+          "trained": 78,
+          "intersection": 43
+        }
+      ]
+    },
+    {
+      "global_prefix": 3038,
+      "intersection": 1346,
+      "union": 4730,
+      "overlap_fraction": 0.44305464121132326,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 97,
+          "trained": 98,
+          "intersection": 55
+        },
+        {
+          "layer": 1,
+          "bundled": 83,
+          "trained": 83,
+          "intersection": 49
+        },
+        {
+          "layer": 2,
+          "bundled": 98,
+          "trained": 98,
+          "intersection": 61
+        },
+        {
+          "layer": 3,
+          "bundled": 67,
+          "trained": 67,
+          "intersection": 36
+        },
+        {
+          "layer": 4,
+          "bundled": 93,
+          "trained": 93,
+          "intersection": 53
+        },
+        {
+          "layer": 5,
+          "bundled": 88,
+          "trained": 88,
+          "intersection": 45
+        },
+        {
+          "layer": 6,
+          "bundled": 75,
+          "trained": 75,
+          "intersection": 24
+        },
+        {
+          "layer": 7,
+          "bundled": 85,
+          "trained": 85,
+          "intersection": 38
+        },
+        {
+          "layer": 8,
+          "bundled": 86,
+          "trained": 85,
+          "intersection": 39
+        },
+        {
+          "layer": 9,
+          "bundled": 71,
+          "trained": 71,
+          "intersection": 35
+        },
+        {
+          "layer": 10,
+          "bundled": 59,
+          "trained": 59,
+          "intersection": 14
+        },
+        {
+          "layer": 11,
+          "bundled": 68,
+          "trained": 68,
+          "intersection": 31
+        },
+        {
+          "layer": 12,
+          "bundled": 71,
+          "trained": 71,
+          "intersection": 32
+        },
+        {
+          "layer": 13,
+          "bundled": 68,
+          "trained": 68,
+          "intersection": 32
+        },
+        {
+          "layer": 14,
+          "bundled": 83,
+          "trained": 83,
+          "intersection": 40
+        },
+        {
+          "layer": 15,
+          "bundled": 67,
+          "trained": 67,
+          "intersection": 14
+        },
+        {
+          "layer": 16,
+          "bundled": 64,
+          "trained": 64,
+          "intersection": 15
+        },
+        {
+          "layer": 17,
+          "bundled": 57,
+          "trained": 57,
+          "intersection": 14
+        },
+        {
+          "layer": 18,
+          "bundled": 89,
+          "trained": 89,
+          "intersection": 48
+        },
+        {
+          "layer": 19,
+          "bundled": 63,
+          "trained": 61,
+          "intersection": 7
+        },
+        {
+          "layer": 20,
+          "bundled": 65,
+          "trained": 66,
+          "intersection": 15
+        },
+        {
+          "layer": 21,
+          "bundled": 79,
+          "trained": 79,
+          "intersection": 24
+        },
+        {
+          "layer": 22,
+          "bundled": 64,
+          "trained": 65,
+          "intersection": 24
+        },
+        {
+          "layer": 23,
+          "bundled": 74,
+          "trained": 74,
+          "intersection": 27
+        },
+        {
+          "layer": 24,
+          "bundled": 74,
+          "trained": 72,
+          "intersection": 20
+        },
+        {
+          "layer": 25,
+          "bundled": 77,
+          "trained": 77,
+          "intersection": 29
+        },
+        {
+          "layer": 26,
+          "bundled": 91,
+          "trained": 91,
+          "intersection": 55
+        },
+        {
+          "layer": 27,
+          "bundled": 84,
+          "trained": 84,
+          "intersection": 27
+        },
+        {
+          "layer": 28,
+          "bundled": 73,
+          "trained": 73,
+          "intersection": 35
+        },
+        {
+          "layer": 29,
+          "bundled": 81,
+          "trained": 82,
+          "intersection": 44
+        },
+        {
+          "layer": 30,
+          "bundled": 74,
+          "trained": 75,
+          "intersection": 36
+        },
+        {
+          "layer": 31,
+          "bundled": 71,
+          "trained": 71,
+          "intersection": 24
+        },
+        {
+          "layer": 32,
+          "bundled": 78,
+          "trained": 76,
+          "intersection": 42
+        },
+        {
+          "layer": 33,
+          "bundled": 80,
+          "trained": 80,
+          "intersection": 35
+        },
+        {
+          "layer": 34,
+          "bundled": 66,
+          "trained": 66,
+          "intersection": 31
+        },
+        {
+          "layer": 35,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 42
+        },
+        {
+          "layer": 36,
+          "bundled": 63,
+          "trained": 63,
+          "intersection": 33
+        },
+        {
+          "layer": 37,
+          "bundled": 72,
+          "trained": 72,
+          "intersection": 38
+        },
+        {
+          "layer": 38,
+          "bundled": 80,
+          "trained": 82,
+          "intersection": 40
+        },
+        {
+          "layer": 39,
+          "bundled": 78,
+          "trained": 78,
+          "intersection": 43
+        }
+      ]
+    },
+    {
+      "global_prefix": 3059,
+      "intersection": 1364,
+      "union": 4754,
+      "overlap_fraction": 0.4458973520758418,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 98,
+          "trained": 98,
+          "intersection": 56
+        },
+        {
+          "layer": 1,
+          "bundled": 83,
+          "trained": 83,
+          "intersection": 49
+        },
+        {
+          "layer": 2,
+          "bundled": 98,
+          "trained": 98,
+          "intersection": 61
+        },
+        {
+          "layer": 3,
+          "bundled": 68,
+          "trained": 67,
+          "intersection": 37
+        },
+        {
+          "layer": 4,
+          "bundled": 93,
+          "trained": 93,
+          "intersection": 53
+        },
+        {
+          "layer": 5,
+          "bundled": 88,
+          "trained": 88,
+          "intersection": 45
+        },
+        {
+          "layer": 6,
+          "bundled": 75,
+          "trained": 75,
+          "intersection": 24
+        },
+        {
+          "layer": 7,
+          "bundled": 86,
+          "trained": 87,
+          "intersection": 39
+        },
+        {
+          "layer": 8,
+          "bundled": 87,
+          "trained": 87,
+          "intersection": 39
+        },
+        {
+          "layer": 9,
+          "bundled": 71,
+          "trained": 71,
+          "intersection": 35
+        },
+        {
+          "layer": 10,
+          "bundled": 61,
+          "trained": 59,
+          "intersection": 14
+        },
+        {
+          "layer": 11,
+          "bundled": 69,
+          "trained": 68,
+          "intersection": 31
+        },
+        {
+          "layer": 12,
+          "bundled": 71,
+          "trained": 71,
+          "intersection": 32
+        },
+        {
+          "layer": 13,
+          "bundled": 68,
+          "trained": 68,
+          "intersection": 32
+        },
+        {
+          "layer": 14,
+          "bundled": 83,
+          "trained": 83,
+          "intersection": 40
+        },
+        {
+          "layer": 15,
+          "bundled": 67,
+          "trained": 67,
+          "intersection": 14
+        },
+        {
+          "layer": 16,
+          "bundled": 64,
+          "trained": 66,
+          "intersection": 16
+        },
+        {
+          "layer": 17,
+          "bundled": 57,
+          "trained": 57,
+          "intersection": 14
+        },
+        {
+          "layer": 18,
+          "bundled": 90,
+          "trained": 90,
+          "intersection": 48
+        },
+        {
+          "layer": 19,
+          "bundled": 64,
+          "trained": 64,
+          "intersection": 9
+        },
+        {
+          "layer": 20,
+          "bundled": 66,
+          "trained": 68,
+          "intersection": 17
+        },
+        {
+          "layer": 21,
+          "bundled": 79,
+          "trained": 79,
+          "intersection": 24
+        },
+        {
+          "layer": 22,
+          "bundled": 66,
+          "trained": 65,
+          "intersection": 26
+        },
+        {
+          "layer": 23,
+          "bundled": 74,
+          "trained": 74,
+          "intersection": 27
+        },
+        {
+          "layer": 24,
+          "bundled": 75,
+          "trained": 74,
+          "intersection": 22
+        },
+        {
+          "layer": 25,
+          "bundled": 78,
+          "trained": 77,
+          "intersection": 29
+        },
+        {
+          "layer": 26,
+          "bundled": 91,
+          "trained": 91,
+          "intersection": 55
+        },
+        {
+          "layer": 27,
+          "bundled": 85,
+          "trained": 85,
+          "intersection": 28
+        },
+        {
+          "layer": 28,
+          "bundled": 73,
+          "trained": 73,
+          "intersection": 35
+        },
+        {
+          "layer": 29,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 44
+        },
+        {
+          "layer": 30,
+          "bundled": 75,
+          "trained": 75,
+          "intersection": 36
+        },
+        {
+          "layer": 31,
+          "bundled": 71,
+          "trained": 72,
+          "intersection": 25
+        },
+        {
+          "layer": 32,
+          "bundled": 78,
+          "trained": 78,
+          "intersection": 43
+        },
+        {
+          "layer": 33,
+          "bundled": 81,
+          "trained": 80,
+          "intersection": 36
+        },
+        {
+          "layer": 34,
+          "bundled": 67,
+          "trained": 67,
+          "intersection": 32
+        },
+        {
+          "layer": 35,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 42
+        },
+        {
+          "layer": 36,
+          "bundled": 63,
+          "trained": 64,
+          "intersection": 33
+        },
+        {
+          "layer": 37,
+          "bundled": 72,
+          "trained": 73,
+          "intersection": 38
+        },
+        {
+          "layer": 38,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 41
+        },
+        {
+          "layer": 39,
+          "bundled": 78,
+          "trained": 78,
+          "intersection": 43
+        }
+      ]
+    },
+    {
+      "global_prefix": 3310,
+      "intersection": 1556,
+      "union": 5064,
+      "overlap_fraction": 0.4700906344410876,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 108,
+          "trained": 99,
+          "intersection": 63
+        },
+        {
+          "layer": 1,
+          "bundled": 89,
+          "trained": 86,
+          "intersection": 52
+        },
+        {
+          "layer": 2,
+          "bundled": 101,
+          "trained": 99,
+          "intersection": 62
+        },
+        {
+          "layer": 3,
+          "bundled": 75,
+          "trained": 75,
+          "intersection": 44
+        },
+        {
+          "layer": 4,
+          "bundled": 102,
+          "trained": 97,
+          "intersection": 60
+        },
+        {
+          "layer": 5,
+          "bundled": 94,
+          "trained": 93,
+          "intersection": 47
+        },
+        {
+          "layer": 6,
+          "bundled": 78,
+          "trained": 86,
+          "intersection": 28
+        },
+        {
+          "layer": 7,
+          "bundled": 90,
+          "trained": 97,
+          "intersection": 44
+        },
+        {
+          "layer": 8,
+          "bundled": 92,
+          "trained": 94,
+          "intersection": 44
+        },
+        {
+          "layer": 9,
+          "bundled": 77,
+          "trained": 76,
+          "intersection": 39
+        },
+        {
+          "layer": 10,
+          "bundled": 66,
+          "trained": 71,
+          "intersection": 18
+        },
+        {
+          "layer": 11,
+          "bundled": 78,
+          "trained": 76,
+          "intersection": 37
+        },
+        {
+          "layer": 12,
+          "bundled": 82,
+          "trained": 74,
+          "intersection": 43
+        },
+        {
+          "layer": 13,
+          "bundled": 72,
+          "trained": 77,
+          "intersection": 38
+        },
+        {
+          "layer": 14,
+          "bundled": 97,
+          "trained": 84,
+          "intersection": 49
+        },
+        {
+          "layer": 15,
+          "bundled": 72,
+          "trained": 77,
+          "intersection": 21
+        },
+        {
+          "layer": 16,
+          "bundled": 68,
+          "trained": 76,
+          "intersection": 22
+        },
+        {
+          "layer": 17,
+          "bundled": 63,
+          "trained": 66,
+          "intersection": 19
+        },
+        {
+          "layer": 18,
+          "bundled": 97,
+          "trained": 93,
+          "intersection": 51
+        },
+        {
+          "layer": 19,
+          "bundled": 70,
+          "trained": 78,
+          "intersection": 16
+        },
+        {
+          "layer": 20,
+          "bundled": 71,
+          "trained": 78,
+          "intersection": 21
+        },
+        {
+          "layer": 21,
+          "bundled": 86,
+          "trained": 82,
+          "intersection": 29
+        },
+        {
+          "layer": 22,
+          "bundled": 73,
+          "trained": 72,
+          "intersection": 29
+        },
+        {
+          "layer": 23,
+          "bundled": 78,
+          "trained": 77,
+          "intersection": 29
+        },
+        {
+          "layer": 24,
+          "bundled": 80,
+          "trained": 85,
+          "intersection": 26
+        },
+        {
+          "layer": 25,
+          "bundled": 86,
+          "trained": 86,
+          "intersection": 34
+        },
+        {
+          "layer": 26,
+          "bundled": 93,
+          "trained": 92,
+          "intersection": 56
+        },
+        {
+          "layer": 27,
+          "bundled": 89,
+          "trained": 96,
+          "intersection": 32
+        },
+        {
+          "layer": 28,
+          "bundled": 79,
+          "trained": 79,
+          "intersection": 40
+        },
+        {
+          "layer": 29,
+          "bundled": 86,
+          "trained": 86,
+          "intersection": 48
+        },
+        {
+          "layer": 30,
+          "bundled": 82,
+          "trained": 79,
+          "intersection": 42
+        },
+        {
+          "layer": 31,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 28
+        },
+        {
+          "layer": 32,
+          "bundled": 81,
+          "trained": 88,
+          "intersection": 45
+        },
+        {
+          "layer": 33,
+          "bundled": 91,
+          "trained": 86,
+          "intersection": 42
+        },
+        {
+          "layer": 34,
+          "bundled": 73,
+          "trained": 75,
+          "intersection": 39
+        },
+        {
+          "layer": 35,
+          "bundled": 89,
+          "trained": 86,
+          "intersection": 48
+        },
+        {
+          "layer": 36,
+          "bundled": 72,
+          "trained": 68,
+          "intersection": 38
+        },
+        {
+          "layer": 37,
+          "bundled": 76,
+          "trained": 76,
+          "intersection": 39
+        },
+        {
+          "layer": 38,
+          "bundled": 87,
+          "trained": 85,
+          "intersection": 47
+        },
+        {
+          "layer": 39,
+          "bundled": 85,
+          "trained": 78,
+          "intersection": 47
+        }
+      ]
+    },
+    {
+      "global_prefix": 3322,
+      "intersection": 1563,
+      "union": 5081,
+      "overlap_fraction": 0.47049969897652016,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 109,
+          "trained": 99,
+          "intersection": 64
+        },
+        {
+          "layer": 1,
+          "bundled": 89,
+          "trained": 86,
+          "intersection": 52
+        },
+        {
+          "layer": 2,
+          "bundled": 101,
+          "trained": 99,
+          "intersection": 62
+        },
+        {
+          "layer": 3,
+          "bundled": 76,
+          "trained": 75,
+          "intersection": 44
+        },
+        {
+          "layer": 4,
+          "bundled": 102,
+          "trained": 98,
+          "intersection": 60
+        },
+        {
+          "layer": 5,
+          "bundled": 94,
+          "trained": 93,
+          "intersection": 47
+        },
+        {
+          "layer": 6,
+          "bundled": 78,
+          "trained": 86,
+          "intersection": 28
+        },
+        {
+          "layer": 7,
+          "bundled": 90,
+          "trained": 97,
+          "intersection": 44
+        },
+        {
+          "layer": 8,
+          "bundled": 94,
+          "trained": 94,
+          "intersection": 46
+        },
+        {
+          "layer": 9,
+          "bundled": 77,
+          "trained": 78,
+          "intersection": 39
+        },
+        {
+          "layer": 10,
+          "bundled": 66,
+          "trained": 71,
+          "intersection": 18
+        },
+        {
+          "layer": 11,
+          "bundled": 78,
+          "trained": 76,
+          "intersection": 37
+        },
+        {
+          "layer": 12,
+          "bundled": 82,
+          "trained": 74,
+          "intersection": 43
+        },
+        {
+          "layer": 13,
+          "bundled": 73,
+          "trained": 77,
+          "intersection": 38
+        },
+        {
+          "layer": 14,
+          "bundled": 99,
+          "trained": 84,
+          "intersection": 51
+        },
+        {
+          "layer": 15,
+          "bundled": 72,
+          "trained": 78,
+          "intersection": 21
+        },
+        {
+          "layer": 16,
+          "bundled": 69,
+          "trained": 76,
+          "intersection": 22
+        },
+        {
+          "layer": 17,
+          "bundled": 63,
+          "trained": 66,
+          "intersection": 19
+        },
+        {
+          "layer": 18,
+          "bundled": 97,
+          "trained": 93,
+          "intersection": 51
+        },
+        {
+          "layer": 19,
+          "bundled": 71,
+          "trained": 78,
+          "intersection": 16
+        },
+        {
+          "layer": 20,
+          "bundled": 71,
+          "trained": 79,
+          "intersection": 21
+        },
+        {
+          "layer": 21,
+          "bundled": 86,
+          "trained": 82,
+          "intersection": 29
+        },
+        {
+          "layer": 22,
+          "bundled": 73,
+          "trained": 72,
+          "intersection": 29
+        },
+        {
+          "layer": 23,
+          "bundled": 78,
+          "trained": 77,
+          "intersection": 29
+        },
+        {
+          "layer": 24,
+          "bundled": 80,
+          "trained": 86,
+          "intersection": 26
+        },
+        {
+          "layer": 25,
+          "bundled": 86,
+          "trained": 86,
+          "intersection": 34
+        },
+        {
+          "layer": 26,
+          "bundled": 93,
+          "trained": 92,
+          "intersection": 56
+        },
+        {
+          "layer": 27,
+          "bundled": 91,
+          "trained": 97,
+          "intersection": 34
+        },
+        {
+          "layer": 28,
+          "bundled": 79,
+          "trained": 80,
+          "intersection": 40
+        },
+        {
+          "layer": 29,
+          "bundled": 87,
+          "trained": 87,
+          "intersection": 48
+        },
+        {
+          "layer": 30,
+          "bundled": 82,
+          "trained": 79,
+          "intersection": 42
+        },
+        {
+          "layer": 31,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 28
+        },
+        {
+          "layer": 32,
+          "bundled": 81,
+          "trained": 88,
+          "intersection": 45
+        },
+        {
+          "layer": 33,
+          "bundled": 91,
+          "trained": 87,
+          "intersection": 42
+        },
+        {
+          "layer": 34,
+          "bundled": 73,
+          "trained": 76,
+          "intersection": 39
+        },
+        {
+          "layer": 35,
+          "bundled": 89,
+          "trained": 86,
+          "intersection": 48
+        },
+        {
+          "layer": 36,
+          "bundled": 72,
+          "trained": 68,
+          "intersection": 38
+        },
+        {
+          "layer": 37,
+          "bundled": 76,
+          "trained": 77,
+          "intersection": 39
+        },
+        {
+          "layer": 38,
+          "bundled": 87,
+          "trained": 85,
+          "intersection": 47
+        },
+        {
+          "layer": 39,
+          "bundled": 85,
+          "trained": 78,
+          "intersection": 47
+        }
+      ]
+    },
+    {
+      "global_prefix": 3326,
+      "intersection": 1565,
+      "union": 5087,
+      "overlap_fraction": 0.4705351773902586,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 109,
+          "trained": 99,
+          "intersection": 64
+        },
+        {
+          "layer": 1,
+          "bundled": 89,
+          "trained": 86,
+          "intersection": 52
+        },
+        {
+          "layer": 2,
+          "bundled": 101,
+          "trained": 99,
+          "intersection": 62
+        },
+        {
+          "layer": 3,
+          "bundled": 76,
+          "trained": 75,
+          "intersection": 44
+        },
+        {
+          "layer": 4,
+          "bundled": 102,
+          "trained": 98,
+          "intersection": 60
+        },
+        {
+          "layer": 5,
+          "bundled": 94,
+          "trained": 93,
+          "intersection": 47
+        },
+        {
+          "layer": 6,
+          "bundled": 78,
+          "trained": 86,
+          "intersection": 28
+        },
+        {
+          "layer": 7,
+          "bundled": 90,
+          "trained": 97,
+          "intersection": 44
+        },
+        {
+          "layer": 8,
+          "bundled": 94,
+          "trained": 94,
+          "intersection": 46
+        },
+        {
+          "layer": 9,
+          "bundled": 77,
+          "trained": 80,
+          "intersection": 39
+        },
+        {
+          "layer": 10,
+          "bundled": 66,
+          "trained": 71,
+          "intersection": 18
+        },
+        {
+          "layer": 11,
+          "bundled": 78,
+          "trained": 76,
+          "intersection": 37
+        },
+        {
+          "layer": 12,
+          "bundled": 82,
+          "trained": 75,
+          "intersection": 44
+        },
+        {
+          "layer": 13,
+          "bundled": 73,
+          "trained": 77,
+          "intersection": 38
+        },
+        {
+          "layer": 14,
+          "bundled": 99,
+          "trained": 84,
+          "intersection": 51
+        },
+        {
+          "layer": 15,
+          "bundled": 72,
+          "trained": 79,
+          "intersection": 21
+        },
+        {
+          "layer": 16,
+          "bundled": 69,
+          "trained": 76,
+          "intersection": 22
+        },
+        {
+          "layer": 17,
+          "bundled": 63,
+          "trained": 66,
+          "intersection": 19
+        },
+        {
+          "layer": 18,
+          "bundled": 97,
+          "trained": 93,
+          "intersection": 51
+        },
+        {
+          "layer": 19,
+          "bundled": 71,
+          "trained": 78,
+          "intersection": 16
+        },
+        {
+          "layer": 20,
+          "bundled": 71,
+          "trained": 79,
+          "intersection": 21
+        },
+        {
+          "layer": 21,
+          "bundled": 86,
+          "trained": 82,
+          "intersection": 29
+        },
+        {
+          "layer": 22,
+          "bundled": 73,
+          "trained": 72,
+          "intersection": 29
+        },
+        {
+          "layer": 23,
+          "bundled": 78,
+          "trained": 77,
+          "intersection": 29
+        },
+        {
+          "layer": 24,
+          "bundled": 80,
+          "trained": 86,
+          "intersection": 26
+        },
+        {
+          "layer": 25,
+          "bundled": 86,
+          "trained": 86,
+          "intersection": 34
+        },
+        {
+          "layer": 26,
+          "bundled": 94,
+          "trained": 92,
+          "intersection": 57
+        },
+        {
+          "layer": 27,
+          "bundled": 91,
+          "trained": 97,
+          "intersection": 34
+        },
+        {
+          "layer": 28,
+          "bundled": 79,
+          "trained": 80,
+          "intersection": 40
+        },
+        {
+          "layer": 29,
+          "bundled": 87,
+          "trained": 87,
+          "intersection": 48
+        },
+        {
+          "layer": 30,
+          "bundled": 83,
+          "trained": 79,
+          "intersection": 42
+        },
+        {
+          "layer": 31,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 28
+        },
+        {
+          "layer": 32,
+          "bundled": 81,
+          "trained": 88,
+          "intersection": 45
+        },
+        {
+          "layer": 33,
+          "bundled": 91,
+          "trained": 87,
+          "intersection": 42
+        },
+        {
+          "layer": 34,
+          "bundled": 74,
+          "trained": 76,
+          "intersection": 39
+        },
+        {
+          "layer": 35,
+          "bundled": 89,
+          "trained": 86,
+          "intersection": 48
+        },
+        {
+          "layer": 36,
+          "bundled": 72,
+          "trained": 68,
+          "intersection": 38
+        },
+        {
+          "layer": 37,
+          "bundled": 76,
+          "trained": 77,
+          "intersection": 39
+        },
+        {
+          "layer": 38,
+          "bundled": 87,
+          "trained": 85,
+          "intersection": 47
+        },
+        {
+          "layer": 39,
+          "bundled": 86,
+          "trained": 78,
+          "intersection": 47
+        }
+      ]
+    },
+    {
+      "global_prefix": 3333,
+      "intersection": 1570,
+      "union": 5096,
+      "overlap_fraction": 0.47104710471047107,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 109,
+          "trained": 99,
+          "intersection": 64
+        },
+        {
+          "layer": 1,
+          "bundled": 90,
+          "trained": 86,
+          "intersection": 53
+        },
+        {
+          "layer": 2,
+          "bundled": 101,
+          "trained": 99,
+          "intersection": 62
+        },
+        {
+          "layer": 3,
+          "bundled": 76,
+          "trained": 75,
+          "intersection": 44
+        },
+        {
+          "layer": 4,
+          "bundled": 102,
+          "trained": 98,
+          "intersection": 60
+        },
+        {
+          "layer": 5,
+          "bundled": 94,
+          "trained": 93,
+          "intersection": 47
+        },
+        {
+          "layer": 6,
+          "bundled": 78,
+          "trained": 87,
+          "intersection": 29
+        },
+        {
+          "layer": 7,
+          "bundled": 90,
+          "trained": 98,
+          "intersection": 44
+        },
+        {
+          "layer": 8,
+          "bundled": 94,
+          "trained": 94,
+          "intersection": 46
+        },
+        {
+          "layer": 9,
+          "bundled": 77,
+          "trained": 80,
+          "intersection": 39
+        },
+        {
+          "layer": 10,
+          "bundled": 66,
+          "trained": 73,
+          "intersection": 18
+        },
+        {
+          "layer": 11,
+          "bundled": 78,
+          "trained": 76,
+          "intersection": 37
+        },
+        {
+          "layer": 12,
+          "bundled": 82,
+          "trained": 75,
+          "intersection": 44
+        },
+        {
+          "layer": 13,
+          "bundled": 73,
+          "trained": 77,
+          "intersection": 38
+        },
+        {
+          "layer": 14,
+          "bundled": 102,
+          "trained": 84,
+          "intersection": 51
+        },
+        {
+          "layer": 15,
+          "bundled": 72,
+          "trained": 79,
+          "intersection": 21
+        },
+        {
+          "layer": 16,
+          "bundled": 69,
+          "trained": 76,
+          "intersection": 22
+        },
+        {
+          "layer": 17,
+          "bundled": 64,
+          "trained": 66,
+          "intersection": 19
+        },
+        {
+          "layer": 18,
+          "bundled": 97,
+          "trained": 93,
+          "intersection": 51
+        },
+        {
+          "layer": 19,
+          "bundled": 71,
+          "trained": 79,
+          "intersection": 17
+        },
+        {
+          "layer": 20,
+          "bundled": 71,
+          "trained": 79,
+          "intersection": 21
+        },
+        {
+          "layer": 21,
+          "bundled": 86,
+          "trained": 82,
+          "intersection": 29
+        },
+        {
+          "layer": 22,
+          "bundled": 74,
+          "trained": 73,
+          "intersection": 30
+        },
+        {
+          "layer": 23,
+          "bundled": 78,
+          "trained": 77,
+          "intersection": 29
+        },
+        {
+          "layer": 24,
+          "bundled": 80,
+          "trained": 86,
+          "intersection": 26
+        },
+        {
+          "layer": 25,
+          "bundled": 86,
+          "trained": 87,
+          "intersection": 34
+        },
+        {
+          "layer": 26,
+          "bundled": 94,
+          "trained": 92,
+          "intersection": 57
+        },
+        {
+          "layer": 27,
+          "bundled": 92,
+          "trained": 97,
+          "intersection": 35
+        },
+        {
+          "layer": 28,
+          "bundled": 79,
+          "trained": 80,
+          "intersection": 40
+        },
+        {
+          "layer": 29,
+          "bundled": 87,
+          "trained": 87,
+          "intersection": 48
+        },
+        {
+          "layer": 30,
+          "bundled": 83,
+          "trained": 79,
+          "intersection": 42
+        },
+        {
+          "layer": 31,
+          "bundled": 82,
+          "trained": 82,
+          "intersection": 28
+        },
+        {
+          "layer": 32,
+          "bundled": 81,
+          "trained": 88,
+          "intersection": 45
+        },
+        {
+          "layer": 33,
+          "bundled": 91,
+          "trained": 87,
+          "intersection": 42
+        },
+        {
+          "layer": 34,
+          "bundled": 74,
+          "trained": 76,
+          "intersection": 39
+        },
+        {
+          "layer": 35,
+          "bundled": 89,
+          "trained": 86,
+          "intersection": 48
+        },
+        {
+          "layer": 36,
+          "bundled": 72,
+          "trained": 68,
+          "intersection": 38
+        },
+        {
+          "layer": 37,
+          "bundled": 76,
+          "trained": 77,
+          "intersection": 39
+        },
+        {
+          "layer": 38,
+          "bundled": 87,
+          "trained": 85,
+          "intersection": 47
+        },
+        {
+          "layer": 39,
+          "bundled": 86,
+          "trained": 78,
+          "intersection": 47
+        }
+      ]
+    },
+    {
+      "global_prefix": 5120,
+      "intersection": 3237,
+      "union": 7003,
+      "overlap_fraction": 0.6322265625,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 173,
+          "trained": 154,
+          "intersection": 134
+        },
+        {
+          "layer": 1,
+          "bundled": 147,
+          "trained": 138,
+          "intersection": 107
+        },
+        {
+          "layer": 2,
+          "bundled": 148,
+          "trained": 134,
+          "intersection": 105
+        },
+        {
+          "layer": 3,
+          "bundled": 118,
+          "trained": 124,
+          "intersection": 78
+        },
+        {
+          "layer": 4,
+          "bundled": 140,
+          "trained": 128,
+          "intersection": 89
+        },
+        {
+          "layer": 5,
+          "bundled": 133,
+          "trained": 124,
+          "intersection": 83
+        },
+        {
+          "layer": 6,
+          "bundled": 127,
+          "trained": 136,
+          "intersection": 71
+        },
+        {
+          "layer": 7,
+          "bundled": 133,
+          "trained": 135,
+          "intersection": 77
+        },
+        {
+          "layer": 8,
+          "bundled": 139,
+          "trained": 140,
+          "intersection": 89
+        },
+        {
+          "layer": 9,
+          "bundled": 121,
+          "trained": 131,
+          "intersection": 82
+        },
+        {
+          "layer": 10,
+          "bundled": 124,
+          "trained": 126,
+          "intersection": 69
+        },
+        {
+          "layer": 11,
+          "bundled": 120,
+          "trained": 126,
+          "intersection": 77
+        },
+        {
+          "layer": 12,
+          "bundled": 123,
+          "trained": 125,
+          "intersection": 87
+        },
+        {
+          "layer": 13,
+          "bundled": 122,
+          "trained": 129,
+          "intersection": 88
+        },
+        {
+          "layer": 14,
+          "bundled": 164,
+          "trained": 154,
+          "intersection": 121
+        },
+        {
+          "layer": 15,
+          "bundled": 125,
+          "trained": 136,
+          "intersection": 65
+        },
+        {
+          "layer": 16,
+          "bundled": 113,
+          "trained": 125,
+          "intersection": 57
+        },
+        {
+          "layer": 17,
+          "bundled": 107,
+          "trained": 118,
+          "intersection": 63
+        },
+        {
+          "layer": 18,
+          "bundled": 153,
+          "trained": 144,
+          "intersection": 107
+        },
+        {
+          "layer": 19,
+          "bundled": 110,
+          "trained": 124,
+          "intersection": 49
+        },
+        {
+          "layer": 20,
+          "bundled": 110,
+          "trained": 143,
+          "intersection": 59
+        },
+        {
+          "layer": 21,
+          "bundled": 137,
+          "trained": 134,
+          "intersection": 75
+        },
+        {
+          "layer": 22,
+          "bundled": 134,
+          "trained": 124,
+          "intersection": 80
+        },
+        {
+          "layer": 23,
+          "bundled": 127,
+          "trained": 124,
+          "intersection": 71
+        },
+        {
+          "layer": 24,
+          "bundled": 118,
+          "trained": 125,
+          "intersection": 61
+        },
+        {
+          "layer": 25,
+          "bundled": 132,
+          "trained": 132,
+          "intersection": 81
+        },
+        {
+          "layer": 26,
+          "bundled": 141,
+          "trained": 130,
+          "intersection": 100
+        },
+        {
+          "layer": 27,
+          "bundled": 136,
+          "trained": 125,
+          "intersection": 69
+        },
+        {
+          "layer": 28,
+          "bundled": 114,
+          "trained": 124,
+          "intersection": 75
+        },
+        {
+          "layer": 29,
+          "bundled": 121,
+          "trained": 126,
+          "intersection": 86
+        },
+        {
+          "layer": 30,
+          "bundled": 118,
+          "trained": 118,
+          "intersection": 74
+        },
+        {
+          "layer": 31,
+          "bundled": 126,
+          "trained": 114,
+          "intersection": 66
+        },
+        {
+          "layer": 32,
+          "bundled": 116,
+          "trained": 117,
+          "intersection": 72
+        },
+        {
+          "layer": 33,
+          "bundled": 126,
+          "trained": 117,
+          "intersection": 74
+        },
+        {
+          "layer": 34,
+          "bundled": 112,
+          "trained": 112,
+          "intersection": 76
+        },
+        {
+          "layer": 35,
+          "bundled": 130,
+          "trained": 113,
+          "intersection": 82
+        },
+        {
+          "layer": 36,
+          "bundled": 111,
+          "trained": 106,
+          "intersection": 70
+        },
+        {
+          "layer": 37,
+          "bundled": 104,
+          "trained": 121,
+          "intersection": 74
+        },
+        {
+          "layer": 38,
+          "bundled": 133,
+          "trained": 132,
+          "intersection": 96
+        },
+        {
+          "layer": 39,
+          "bundled": 134,
+          "trained": 132,
+          "intersection": 98
+        }
+      ]
+    },
+    {
+      "global_prefix": 10240,
+      "intersection": 10240,
+      "union": 10240,
+      "overlap_fraction": 1.0,
+      "per_layer": [
+        {
+          "layer": 0,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 1,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 2,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 3,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 4,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 5,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 6,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 7,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 8,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 9,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 10,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 11,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 12,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 13,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 14,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 15,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 16,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 17,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 18,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 19,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 20,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 21,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 22,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 23,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 24,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 25,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 26,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 27,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 28,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 29,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 30,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 31,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 32,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 33,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 34,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 35,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 36,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 37,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 38,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        },
+        {
+          "layer": 39,
+          "bundled": 256,
+          "trained": 256,
+          "intersection": 256
+        }
+      ]
+    }
+  ],
+  "interpretation": "Global rank prefixes are proxies. Exact byte-budget and layer allocation rules are not exposed by the captured logs or installed native source."
+}

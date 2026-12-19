@@ -1,0 +1,29 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    htt[local path removed]  openai+anthropic  stats htt[local path removed]
+[server] qwen4  resident-experts drafter=dflash2 adapt-every=1 adapt-swaps=96 adapt-decay=0.85 expert-profile=[local path removed] kv=nvfp4 kv-resident=16384 prefill=8192 ctx=262144 ple-io=direct reserve=256MiB suffix-draft=0 max-running=1 grammar=on spec=8 temp=1.0 top_p=0.95 top_k=20
+[server] engine log: [local path removed]
+[server] warning: this CPU has no AVX-512: the expert kernels run on AVX-2 (multi-token for the i-quant gate/up rows)
+[server] planning weight allocation
+[server] auto     ram-experts=10.9GB pool-affinity=auto pool=7
+[server] ram      floor 4.5 GiB (0.0 file cache) of 20.7 GiB free, 0.0 GiB experts on SSD, RAM copy target 7.2 GiB
+[server] loading model weights [=========>              ]   5.6/14.0 GiB  394 MB/s
+[server] loading model weights [=====================>  ]  12.7/14.0 GiB  380 MB/s
+[server] placed   ram 8.1GiB 36.4s
+[server] placed   cuda0 5.8GiB 36.9s
+[server] warning: prefill gemm: no one algorithm for a 4096 x 2048 product at every window width: cublasGemmEx runs every width (a chunk's bits may depend on its width)
+[server] loaded   14.0GiB 47.0s  cuda0=5.8GiB ram=8.2GiB
+[server] kv       0.2/0.6GiB cuda0 elastic slots=1 ceiling=262144
+[server] slots    slots 1 × up to 262144 ctx, others queue
+[server] weights  loaded, ctx=262144 images=off
+[server] thinking budget 496 tokens, output cap 1024 (answer-room auto)
+[server] s1 read  pp=24576/65016 3580t/s 7s
+[server] s1 read  pp=49152/65016 3638t/s 14s
+[server] s1 read  pp=65012/65016 3362t/s 19s
+[server] live | s1 tg=69/1024 78.1t/s | total 78t/s
+[server] live | s1 tg=278/1024 94.4t/s | total 94t/s
+[server] live | s1 tg=485/1024 97.8t/s | total 98t/s
+[server] thinking budget reached (496 tokens), wrapping up
+[server] live | s1 tg=668/1024 95.5t/s | total 95t/s
+[server] live | s1 tg=874/1024 96.3t/s | total 96t/s
+[server] live | s1 tg=1013/1024 91.3t/s | total 91t/s
+[server] s1 done  pp=65016/0c 19.4s 3348t/s  tg=1024 90.0t/s acc=69% dl=2.7  ttft=19.5s  end=length  hit=82.9%  pcie=0.0%

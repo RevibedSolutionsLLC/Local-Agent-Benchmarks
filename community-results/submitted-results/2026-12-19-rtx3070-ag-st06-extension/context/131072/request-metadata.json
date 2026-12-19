@@ -1,0 +1,10 @@
+{
+  "model": "qwen4",
+  "temperature": 0,
+  "max_tokens": 1024,
+  "stream": false,
+  "system": "You are an analyst. Treat the register as reference data.",
+  "instruction": "Write a detailed technical explanation of how to validate an inventory data pipeline, including SQL examples, error handling, testing and monitoring. Continue with concrete examples until the response limit.",
+  "register_characters": 627038,
+  "user_content_sha256": "9f230a453658afb1ef4adf4a1c21acb802d6d8ecf07e1bd5a71516b459c97423"
+}

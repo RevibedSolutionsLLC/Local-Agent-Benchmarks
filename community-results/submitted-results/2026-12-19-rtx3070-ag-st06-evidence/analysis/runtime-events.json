@@ -1,0 +1,156 @@
+{
+  "A": {
+    "adaptive_windows": [
+      {
+        "window": 2000,
+        "swaps": 62220,
+        "rounds": 718,
+        "after_call_record": 136
+      },
+      {
+        "window": 4000,
+        "swaps": 63213,
+        "rounds": 724,
+        "after_call_record": 275
+      }
+    ],
+    "capacity_events": [
+      {
+        "from": 3322,
+        "to": 3038,
+        "after_call_record": 0,
+        "line": "12-19 19:47:13 basalt serve: elastic KV: 196600 cells backed (+264 MiB), the expert cache 3322 -> 3038 slots, in 60.9 ms"
+      },
+      {
+        "from": 3038,
+        "to": 3030,
+        "after_call_record": 141,
+        "line": "12-19 19:50:54 basalt serve: elastic KV: 212984 cells backed (+24 MiB), the expert cache 3038 -> 3030 slots, in 6.0 ms"
+      },
+      {
+        "from": 3030,
+        "to": 2993,
+        "after_call_record": 296,
+        "line": "12-19 19:53:51 basalt serve: elastic KV: 229368 cells backed (+24 MiB), the expert cache 3030 -> 2993 slots, in 5.7 ms"
+      },
+      {
+        "from": 2993,
+        "to": 2993,
+        "after_call_record": 296,
+        "line": "12-19 19:53:51 basalt serve: elastic KV: 229368 -> 212992 cells backed, the expert cache 2993 -> 2993 slots, in 0.2 ms"
+      },
+      {
+        "from": 2993,
+        "to": 2993,
+        "after_call_record": 296,
+        "line": "12-19 19:53:51 basalt serve: elastic KV: 229368 cells backed (+4 MiB), the expert cache 2993 -> 2993 slots, in 1.6 ms"
+      }
+    ]
+  },
+  "B": {
+    "adaptive_windows": [
+      {
+        "window": 2000,
+        "swaps": 62772,
+        "rounds": 717,
+        "after_call_record": 136
+      },
+      {
+        "window": 4000,
+        "swaps": 64403,
+        "rounds": 722,
+        "after_call_record": 272
+      }
+    ],
+    "capacity_events": [
+      {
+        "from": 3310,
+        "to": 3038,
+        "after_call_record": 0,
+        "line": "12-19 19:56:00 basalt serve: elastic KV: 196600 cells backed (+264 MiB), the expert cache 3310 -> 3038 slots, in 63.7 ms"
+      },
+      {
+        "from": 3038,
+        "to": 3017,
+        "after_call_record": 141,
+        "line": "12-19 19:59:42 basalt serve: elastic KV: 212984 cells backed (+24 MiB), the expert cache 3038 -> 3017 slots, in 5.6 ms"
+      },
+      {
+        "from": 3017,
+        "to": 2997,
+        "after_call_record": 296,
+        "line": "12-19 20:02:49 basalt serve: elastic KV: 229368 cells backed (+24 MiB), the expert cache 3017 -> 2997 slots, in 17.5 ms"
+      },
+      {
+        "from": 2997,
+        "to": 2997,
+        "after_call_record": 296,
+        "line": "12-19 20:02:49 basalt serve: elastic KV: 229368 -> 212992 cells backed, the expert cache 2997 -> 2997 slots, in 0.2 ms"
+      },
+      {
+        "from": 2997,
+        "to": 2995,
+        "after_call_record": 296,
+        "line": "12-19 20:02:49 basalt serve: elastic KV: 229368 cells backed (+4 MiB), the expert cache 2997 -> 2995 slots, in 2.2 ms"
+      }
+    ]
+  },
+  "C": {
+    "adaptive_windows": [],
+    "capacity_events": [
+      {
+        "from": 3333,
+        "to": 3046,
+        "after_call_record": 0,
+        "line": "12-19 20:44:19 basalt serve: elastic KV: 196600 cells backed (+264 MiB), the expert cache 3333 -> 3046 slots, in 61.3 ms"
+      },
+      {
+        "from": 3046,
+        "to": 3023,
+        "after_call_record": 147,
+        "line": "12-19 20:48:56 basalt serve: elastic KV: 212984 cells backed (+24 MiB), the expert cache 3046 -> 3023 slots, in 5.5 ms"
+      },
+      {
+        "from": 3023,
+        "to": 3005,
+        "after_call_record": 309,
+        "line": "12-19 20:53:08 basalt serve: elastic KV: 229368 cells backed (+24 MiB), the expert cache 3023 -> 3005 slots, in 5.0 ms"
+      }
+    ]
+  },
+  "D": {
+    "adaptive_windows": [],
+    "capacity_events": [
+      {
+        "from": 3326,
+        "to": 3059,
+        "after_call_record": 0,
+        "line": "12-19 20:55:01 basalt serve: elastic KV: 196600 cells backed (+264 MiB), the expert cache 3326 -> 3059 slots, in 58.8 ms"
+      },
+      {
+        "from": 3059,
+        "to": 3040,
+        "after_call_record": 141,
+        "line": "12-19 21:00:54 basalt serve: elastic KV: 212984 cells backed (+24 MiB), the expert cache 3059 -> 3040 slots, in 7.1 ms"
+      },
+      {
+        "from": 3040,
+        "to": 3023,
+        "after_call_record": 296,
+        "line": "12-19 21:06:04 basalt serve: elastic KV: 229368 cells backed (+24 MiB), the expert cache 3040 -> 3023 slots, in 5.7 ms"
+      },
+      {
+        "from": 3023,
+        "to": 3023,
+        "after_call_record": 296,
+        "line": "12-19 21:06:04 basalt serve: elastic KV: 229368 -> 212992 cells backed, the expert cache 3023 -> 3023 slots, in 0.3 ms"
+      },
+      {
+        "from": 3023,
+        "to": 3015,
+        "after_call_record": 296,
+        "line": "12-19 21:06:04 basalt serve: elastic KV: 229368 cells backed (+4 MiB), the expert cache 3023 -> 3015 slots, in 2.9 ms"
+      }
+    ]
+  }
+}

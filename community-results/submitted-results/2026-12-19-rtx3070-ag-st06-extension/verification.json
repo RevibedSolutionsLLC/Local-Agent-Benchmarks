@@ -1,0 +1,22 @@
+{
+  "discrepancies": [],
+  "notes": [
+    "Elapsed time and RAM for context rows are recorded runner values; no independent wall clock reconstruction.",
+    "Reasoning and answer rates lack separate timing fields in saved response timings."
+  ],
+  "additional_checks": [
+    "A raw summary agrees",
+    "B raw summary agrees",
+    "C raw summary agrees",
+    "D raw summary agrees",
+    "A native hit counts agree",
+    "B native hit counts agree",
+    "C native hit counts agree",
+    "D native hit counts agree",
+    "E native hit counts agree",
+    "F native hit counts agree",
+    "G native hit counts agree",
+    "H native hit counts agree",
+    "H fixture and tool error agree"
+  ]
+}

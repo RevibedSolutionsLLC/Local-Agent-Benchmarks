@@ -1,0 +1,177 @@
+{
+  "tasks_per_min": {
+    "values": {
+      "A": 13.367673401003467,
+      "B": 13.044555854614076,
+      "C": 10.308622991321856,
+      "D": 7.985200761255806
+    },
+    "profile_on": {
+      "absolute": -0.3231175463893905,
+      "percent_of_A": -2.4171561998599933
+    },
+    "profile_off": {
+      "absolute": -2.3234222300660505,
+      "percent_of_C": -22.538628408682566
+    },
+    "swapping_bundled": {
+      "absolute": 3.0590504096816105,
+      "percent_of_C": 29.674675388330932
+    },
+    "swapping_trained": {
+      "absolute": 5.0593550933582705,
+      "percent_of_D": 63.35914705997452
+    },
+    "interaction": -2.00030468367666
+  },
+  "prefill_tps": {
+    "values": {
+      "A": 979.1591347785226,
+      "B": 954.0858003999888,
+      "C": 882.7294366111097,
+      "D": 728.2064241232852
+    },
+    "profile_on": {
+      "absolute": -25.073334378533787,
+      "percent_of_A": -2.560700655078417
+    },
+    "profile_off": {
+      "absolute": -154.52301248782453,
+      "percent_of_C": -17.50513872983034
+    },
+    "swapping_bundled": {
+      "absolute": 96.42969816741288,
+      "percent_of_C": 10.924037895192047
+    },
+    "swapping_trained": {
+      "absolute": 225.87937627670362,
+      "percent_of_D": 31.018591541354255
+    },
+    "interaction": -129.44967810929074
+  },
+  "decode_hit_pct": {
+    "values": {
+      "A": 77.37299610051993,
+      "B": 77.07774222755758,
+      "C": 42.37426337262013,
+      "D": 24.30405035854637
+    },
+    "profile_on": {
+      "absolute": -0.2952538729623484,
+      "percent_of_A": -0.38159808698472303
+    },
+    "profile_off": {
+      "absolute": -18.070213014073758,
+      "percent_of_C": -42.6443118436596
+    },
+    "swapping_bundled": {
+      "absolute": 34.9987327278998,
+      "percent_of_C": 82.59431537520017
+    },
+    "swapping_trained": {
+      "absolute": 52.77369186901121,
+      "percent_of_D": 217.13949358426038
+    },
+    "interaction": -17.77495914111141
+  },
+  "elapsed_seconds": {
+    "values": {
+      "A": 448.844,
+      "B": 459.962,
+      "C": 582.037,
+      "D": 751.39
+    },
+    "profile_on": {
+      "absolute": 11.117999999999995,
+      "percent_of_A": 2.4770298812059415
+    },
+    "profile_off": {
+      "absolute": 169.35299999999995,
+      "percent_of_C": 29.0966038241555
+    },
+    "swapping_bundled": {
+      "absolute": -133.19300000000004,
+      "percent_of_C": -22.883940368052208
+    },
+    "swapping_trained": {
+      "absolute": -291.428,
+      "percent_of_D": -38.78518479085428
+    },
+    "interaction": 158.23499999999996
+  },
+  "weighted_decode_tps": {
+    "values": {
+      "A": 84.95,
+      "B": 84.6,
+      "C": 54.85,
+      "D": 43.42
+    },
+    "profile_on": {
+      "absolute": -0.3500000000000085,
+      "percent_of_A": -0.41200706297823253
+    },
+    "profile_off": {
+      "absolute": -11.43,
+      "percent_of_C": -20.838650865998176
+    },
+    "swapping_bundled": {
+      "absolute": 30.1,
+      "percent_of_C": 54.87693710118505
+    },
+    "swapping_trained": {
+      "absolute": 41.17999999999999,
+      "percent_of_D": 94.8410870566559
+    },
+    "interaction": -11.079999999999991
+  },
+  "generated_tokens": {
+    "values": {
+      "A": 19254,
+      "B": 19555,
+      "C": 18298,
+      "D": 19721
+    },
+    "profile_on": {
+      "absolute": 301,
+      "percent_of_A": 1.5633115196842216
+    },
+    "profile_off": {
+      "absolute": 1423,
+      "percent_of_C": 7.776806208328779
+    },
+    "swapping_bundled": {
+      "absolute": 956,
+      "percent_of_C": 5.224614711990381
+    },
+    "swapping_trained": {
+      "absolute": -166,
+      "percent_of_D": -0.8417423051569393
+    },
+    "interaction": 1122
+  },
+  "draft_acceptance_pct": {
+    "values": {
+      "A": 76.12,
+      "B": 76.24,
+      "C": 80.61,
+      "D": 76.69
+    },
+    "profile_on": {
+      "absolute": 0.11999999999999034,
+      "percent_of_A": 0.15764582238569408
+    },
+    "profile_off": {
+      "absolute": -3.9200000000000017,
+      "percent_of_C": -4.862920233221687
+    },
+    "swapping_bundled": {
+      "absolute": -4.489999999999995,
+      "percent_of_C": -5.570028532440138
+    },
+    "swapping_trained": {
+      "absolute": -0.45000000000000284,
+      "percent_of_D": -0.5867779371495669
+    },
+    "interaction": -4.039999999999992
+  }
+}

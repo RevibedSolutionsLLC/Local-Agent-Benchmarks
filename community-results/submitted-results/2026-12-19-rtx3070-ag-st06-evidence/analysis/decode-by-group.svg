@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="75" y="25" font-size="18">Weighted decode throughput (tokens/s)</text>
+<path d="M75 350.0 H775" stroke="#ddd"/>
+<text x="65" y="354.0" text-anchor="end" font-size="11">0.0</text>
+<path d="M75 292.0 H775" stroke="#ddd"/>
+<text x="65" y="296.0" text-anchor="end" font-size="11">20.8</text>
+<path d="M75 234.0 H775" stroke="#ddd"/>
+<text x="65" y="238.0" text-anchor="end" font-size="11">41.5</text>
+<path d="M75 176.0 H775" stroke="#ddd"/>
+<text x="65" y="180.0" text-anchor="end" font-size="11">62.3</text>
+<path d="M75 118.0 H775" stroke="#ddd"/>
+<text x="65" y="122.0" text-anchor="end" font-size="11">83.1</text>
+<path d="M75 60.0 H775" stroke="#ddd"/>
+<text x="65" y="64.0" text-anchor="end" font-size="11">103.8</text>
+<text x="75.0" y="369" text-anchor="middle" font-size="11">10</text>
+<text x="152.8" y="369" text-anchor="middle" font-size="11">20</text>
+<text x="230.6" y="369" text-anchor="middle" font-size="11">30</text>
+<text x="308.3" y="369" text-anchor="middle" font-size="11">40</text>
+<text x="386.1" y="369" text-anchor="middle" font-size="11">50</text>
+<text x="463.9" y="369" text-anchor="middle" font-size="11">60</text>
+<text x="541.7" y="369" text-anchor="middle" font-size="11">70</text>
+<text x="619.4" y="369" text-anchor="middle" font-size="11">80</text>
+<text x="697.2" y="369" text-anchor="middle" font-size="11">90</text>
+<text x="775.0" y="369" text-anchor="middle" font-size="11">100</text>
+<polyline points="75.0,97.7 152.8,104.3 230.6,110.0 308.3,116.1 386.1,117.5 463.9,116.0 541.7,117.5 619.4,118.3 697.2,106.3 775.0,122.3" fill="none" stroke="#1769aa" stroke-width="2.5"/>
+<text x="90" y="397" fill="#1769aa" font-size="13">Run A</text>
+<polyline points="75.0,91.1 152.8,104.7 230.6,107.7 308.3,116.2 386.1,122.1 463.9,116.2 541.7,120.1 619.4,118.6 697.2,116.7 775.0,121.8" fill="none" stroke="#d26916" stroke-width="2.5"/>
+<text x="260" y="397" fill="#d26916" font-size="13">Run B</text>
+<polyline points="75.0,200.7 152.8,187.1 230.6,201.7 308.3,188.0 386.1,195.6 463.9,189.7 541.7,183.8 619.4,213.8 697.2,186.5 775.0,212.8" fill="none" stroke="#16834a" stroke-width="2.5"/>
+<text x="430" y="397" fill="#16834a" font-size="13">Run C</text>
+<polyline points="75.0,221.0 152.8,222.4 230.6,228.3 308.3,226.3 386.1,225.7 463.9,239.5 541.7,230.0 619.4,231.1 697.2,229.0 775.0,232.6" fill="none" stroke="#9b389d" stroke-width="2.5"/>
+<text x="600" y="397" fill="#9b389d" font-size="13">Run D</text>
+<text x="420" y="385" text-anchor="middle" font-size="10">Task group ending at</text>
+</svg>
